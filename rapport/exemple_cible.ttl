@@ -1,0 +1,10 @@
+# Étape 4.3 — RDF cible écrit à la main (Mandela 555, Marie Curie 6, 1 observation)
+@prefix ex:     <http://example.org/nobel/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix qb:     <http://purl.org/linked-data/cube#> .
+@prefix sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#> .
+@prefix sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#> .
+
+# TODO

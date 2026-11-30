@@ -1,0 +1,5 @@
+.venv/
+tools/*.jar
+__pycache__/
+.DS_Store
+.env

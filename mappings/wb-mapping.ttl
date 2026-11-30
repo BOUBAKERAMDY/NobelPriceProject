@@ -1,0 +1,26 @@
+# Étape 5.2 — Mapping Banque mondiale (XPath). Chemins rml:source relatifs au dossier mappings/.
+@base <http://example.org/mapping/> .
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix schema: <https://schema.org/> .
+@prefix ex:     <http://example.org/nobel/> .
+@prefix qb:              <http://purl.org/linked-data/cube#> .
+@prefix sdmx-dimension:  <http://purl.org/linked-data/sdmx/2009/dimension#> .
+@prefix sdmx-measure:    <http://purl.org/linked-data/sdmx/2009/measure#> .
+
+# ---- Observations ----
+<#ObservationMap>
+  rml:logicalSource [
+    rml:source "../data/clean/population.xml" ;   # TODO: un map par indicateur ou wb_clean.xml fusionné
+    rml:referenceFormulation ql:XPath ;
+    rml:iterator "/data/data"                  # TODO: adapter après prétraitement
+  ] ;
+  rr:subjectMap [ rr:template "http://example.org/nobel/obs/{countryiso3code}/{indicator/@id}/{date}" ; rr:class qb:Observation ] .
+  # TODO: sdmx-dimension:refArea, sdmx-dimension:refPeriod, ex:indicator, sdmx-measure:obsValue
+
+# TODO: <#IndicatorMap>  ex:indicator/{code} rdfs:label
+# TODO: <#CountryMap>    ex:country/{countryiso3code} a schema:Country ; schema:name
