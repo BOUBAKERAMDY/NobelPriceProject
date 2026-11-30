@@ -1,0 +1,42 @@
+[
+ {
+  "awardKey": "2021-literature-1004",
+  "laureateId": "1004",
+  "year": 2021,
+  "category": "literature",
+  "categoryLabel": "Literature",
+  "portion": 1.0,
+  "motivation": "for his uncompromising and compassionate penetration of the effects of colonialism and the fate of the refugee in the gulf between cultures and continents",
+  "prizeStatus": "received"
+ },
+ {
+  "awardKey": "1903-physics-6",
+  "laureateId": "6",
+  "year": 1903,
+  "category": "physics",
+  "categoryLabel": "Physics",
+  "portion": 0.25,
+  "motivation": "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel",
+  "prizeStatus": "received"
+ },
+ {
+  "awardKey": "1911-chemistry-6",
+  "laureateId": "6",
+  "year": 1911,
+  "category": "chemistry",
+  "categoryLabel": "Chemistry",
+  "portion": 1.0,
+  "motivation": "in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element",
+  "prizeStatus": "received"
+ },
+ {
+  "awardKey": "1993-peace-555",
+  "laureateId": "555",
+  "year": 1993,
+  "category": "peace",
+  "categoryLabel": "Peace",
+  "portion": 0.5,
+  "motivation": "for their work for the peaceful termination of the apartheid regime, and for laying the foundations for a new democratic South Africa",
+  "prizeStatus": "received"
+ }
+]

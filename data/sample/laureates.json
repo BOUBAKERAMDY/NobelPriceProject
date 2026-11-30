@@ -1,0 +1,31 @@
+[
+ {
+  "id": "1004",
+  "name": "Abdulrazak Gurnah",
+  "gender": "male",
+  "birthYear": 1948,
+  "wikidataId": "Q317877"
+ },
+ {
+  "id": "6",
+  "name": "Marie Curie",
+  "gender": "female",
+  "birthDate": "1867-11-07",
+  "birthYear": 1867,
+  "deathDate": "1934-07-04",
+  "deathYear": 1934,
+  "birthCountryIso3": "POL",
+  "wikidataId": "Q7186"
+ },
+ {
+  "id": "555",
+  "name": "Nelson Mandela",
+  "gender": "male",
+  "birthDate": "1918-07-18",
+  "birthYear": 1918,
+  "deathDate": "2013-12-05",
+  "deathYear": 2013,
+  "birthCountryIso3": "ZAF",
+  "wikidataId": "Q8023"
+ }
+]

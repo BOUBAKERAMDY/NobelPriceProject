@@ -1,10 +1,93 @@
-# Étape 4.3 — RDF cible écrit à la main (Mandela 555, Marie Curie 6, 1 observation)
 @prefix ex:     <http://example.org/nobel/> .
 @prefix schema: <https://schema.org/> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix wd:     <http://www.wikidata.org/entity/> .
 @prefix qb:     <http://purl.org/linked-data/cube#> .
 @prefix sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#> .
 @prefix sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#> .
 
-# TODO
+<http://example.org/nobel/laureate/555> a schema:Person ;
+    schema:name       "Nelson Mandela" ;
+    schema:gender     "male" ;
+    schema:birthDate  "1918-07-18"^^xsd:date ;
+    ex:birthYear      1918 ;
+    schema:deathDate  "2013-12-05"^^xsd:date ;
+    ex:deathYear      2013 ;
+    ex:birthCountry   <http://example.org/nobel/country/ZAF> ;
+    owl:sameAs        wd:Q8023 ;
+    ex:received       <http://example.org/nobel/award/1993-peace-555> .
+
+<http://example.org/nobel/laureate/6> a schema:Person ;
+    schema:name       "Marie Curie" ;
+    schema:gender     "female" ;
+    schema:birthDate  "1867-11-07"^^xsd:date ;
+    ex:birthYear      1867 ;
+    schema:deathDate  "1934-07-04"^^xsd:date ;
+    ex:deathYear      1934 ;
+    ex:birthCountry   <http://example.org/nobel/country/POL> ;
+    owl:sameAs        wd:Q7186 ;
+    ex:received       <http://example.org/nobel/award/1903-physics-6> ,
+                      <http://example.org/nobel/award/1911-chemistry-6> .
+
+<http://example.org/nobel/award/1993-peace-555> a ex:NobelAward ;
+    ex:year        1993 ;
+    ex:category    <http://example.org/nobel/category/peace> ;
+    ex:portion     0.5 ;
+    ex:motivation  "for their work for the peaceful termination of the apartheid regime, and for laying the foundations for a new democratic South Africa"@en ;
+    ex:prizeStatus "received" ;
+    ex:laureate    <http://example.org/nobel/laureate/555> .
+
+<http://example.org/nobel/award/1903-physics-6> a ex:NobelAward ;
+    ex:year        1903 ;
+    ex:category    <http://example.org/nobel/category/physics> ;
+    ex:portion     0.25 ;
+    ex:motivation  "in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel"@en ;
+    ex:prizeStatus "received" ;
+    ex:laureate    <http://example.org/nobel/laureate/6> .
+
+<http://example.org/nobel/award/1911-chemistry-6> a ex:NobelAward ;
+    ex:year        1911 ;
+    ex:category    <http://example.org/nobel/category/chemistry> ;
+    ex:portion     1.0 ;
+    ex:motivation  "in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element"@en ;
+    ex:prizeStatus "received" ;
+    ex:laureate    <http://example.org/nobel/laureate/6> ;
+    schema:affiliation <http://example.org/nobel/org/sorbonne-university-paris> .
+
+<http://example.org/nobel/category/peace>     a ex:Category ; rdfs:label "Peace"@en .
+<http://example.org/nobel/category/physics>   a ex:Category ; rdfs:label "Physics"@en .
+<http://example.org/nobel/category/chemistry> a ex:Category ; rdfs:label "Chemistry"@en .
+
+<http://example.org/nobel/org/sorbonne-university-paris> a schema:Organization ;
+    schema:name     "Sorbonne University" ;
+    ex:city         "Paris" ;
+    schema:location <http://example.org/nobel/country/FRA> .
+
+<http://example.org/nobel/country/ZAF> a schema:Country ;
+    schema:name "South Africa" ;
+    owl:sameAs  wd:Q258 .
+<http://example.org/nobel/country/POL> a schema:Country ;
+    schema:name "Poland" ;
+    owl:sameAs  wd:Q36 .
+<http://example.org/nobel/country/FRA> a schema:Country ;
+    schema:name "France" ;
+    owl:sameAs  wd:Q142 .
+
+<http://example.org/nobel/indicator/SP.POP.TOTL> a ex:Indicator ;
+    rdfs:label "Population, total"@en .
+<http://example.org/nobel/indicator/SP.DYN.LE00.IN> a ex:Indicator ;
+    rdfs:label "Life expectancy at birth, total (years)"@en .
+
+<http://example.org/nobel/obs/ZAF/SP.POP.TOTL/1993> a qb:Observation ;
+    sdmx-dimension:refArea   <http://example.org/nobel/country/ZAF> ;
+    sdmx-dimension:refPeriod 1993 ;
+    ex:indicator             <http://example.org/nobel/indicator/SP.POP.TOTL> ;
+    sdmx-measure:obsValue    "43297156"^^xsd:decimal .
+
+<http://example.org/nobel/obs/POL/SP.DYN.LE00.IN/1960> a qb:Observation ;
+    sdmx-dimension:refArea   <http://example.org/nobel/country/POL> ;
+    sdmx-dimension:refPeriod 1960 ;
+    ex:indicator             <http://example.org/nobel/indicator/SP.DYN.LE00.IN> ;
+    sdmx-measure:obsValue    "67.6804878048781"^^xsd:decimal .

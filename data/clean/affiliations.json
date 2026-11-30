@@ -1,0 +1,5972 @@
+[
+ {
+  "awardKey": "2001-economics-745",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-physics-102",
+  "orgName": "Niels Bohr Institute",
+  "orgKey": "niels-bohr-institute-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "2004-chemistry-779",
+  "orgName": "Technion - Israel Institute of Technology",
+  "orgKey": "technion-israel-institute-of-technology-haifa",
+  "orgCity": "Haifa",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "1982-chemistry-259",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1979-physics-114",
+  "orgName": "International Centre for Theoretical Physics",
+  "orgKey": "international-centre-for-theoretical-physics-trieste",
+  "orgCity": "Trieste",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1979-physics-114",
+  "orgName": "Imperial College",
+  "orgKey": "imperial-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2019-economics-982",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-chemistry-843",
+  "orgName": "Weizmann Institute of Science",
+  "orgKey": "weizmann-institute-of-science-rehovot",
+  "orgCity": "Rehovot",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "2011-physics-866",
+  "orgName": "Johns Hopkins University",
+  "orgKey": "johns-hopkins-university-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-physics-866",
+  "orgName": "Space Telescope Science Institute",
+  "orgKey": "space-telescope-science-institute-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1939-chemistry-199",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biochemie",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-biochemie-berlin-dahlem",
+  "orgCity": "Berlin-Dahlem",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1939-chemistry-199",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1905-chemistry-164",
+  "orgName": "Munich University",
+  "orgKey": "munich-university-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1928-chemistry-185",
+  "orgName": "Goettingen University",
+  "orgKey": "goettingen-university-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1999-chemistry-292",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-chemistry-853",
+  "orgName": "Hokkaido University",
+  "orgKey": "hokkaido-university-sapporo",
+  "orgCity": "Sapporo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2019-chemistry-978",
+  "orgName": "Asahi Kasei Corporation",
+  "orgKey": "asahi-kasei-corporation-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2019-chemistry-978",
+  "orgName": "Meijo University",
+  "orgKey": "meijo-university-nagoya",
+  "orgCity": "Nagoya",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2022-physics-1012",
+  "orgName": "Institut d’Optique Graduate School – Université Paris-Saclay",
+  "orgKey": "institut-doptique-graduate-school-universite-paris-saclay-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2022-physics-1012",
+  "orgName": "École Polytechnique",
+  "orgKey": "ecole-polytechnique-palaiseau",
+  "orgCity": "Palaiseau",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2000-chemistry-729",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1963-medicine-376",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2000-chemistry-730",
+  "orgName": "University of Pennsylvania",
+  "orgKey": "university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1907-physics-11",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1974-medicine-403",
+  "orgName": "Université Catholique de Louvain",
+  "orgKey": "universite-catholique-de-louvain-louvain",
+  "orgCity": "Louvain",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "1921-physics-26",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-physik-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2007-physics-814",
+  "orgName": "Universit&eacute; Paris-Sud",
+  "orgKey": "universit-eacute-paris-sud-orsay",
+  "orgCity": "Orsay",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2007-physics-814",
+  "orgName": "Unit&eacute; Mixte de Physique CNRS/THALES",
+  "orgKey": "unit-eacute-mixte-de-physique-cnrs-thales-orsay",
+  "orgCity": "Orsay",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1937-medicine-332",
+  "orgName": "Szeged University",
+  "orgKey": "szeged-university-szeged",
+  "orgCity": "Szeged",
+  "orgCountryIso3": "HUN"
+ },
+ {
+  "awardKey": "1910-medicine-304",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1964-physics-83",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "2023-chemistry-1031",
+  "orgName": "Nanocrystals Technology Inc.",
+  "orgKey": "nanocrystals-technology-inc-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-physics-766",
+  "orgName": "Argonne National Laboratory",
+  "orgKey": "argonne-national-laboratory-argonne-il",
+  "orgCity": "Argonne, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1912-medicine-306",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1969-medicine-392",
+  "orgName": "Carnegie Institution of Washington",
+  "orgKey": "carnegie-institution-of-washington-long-island-new-york-ny",
+  "orgCity": "Long Island, New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-medicine-450",
+  "orgName": "University of Texas Southwestern Medical Center at Dallas",
+  "orgKey": "university-of-texas-southwestern-medical-center-at-dallas-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1966-physics-87",
+  "orgName": "École Normale Supérieure",
+  "orgKey": "ecole-normale-superieure-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1913-chemistry-174",
+  "orgName": "University of Zurich",
+  "orgKey": "university-of-zurich-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1979-medicine-417",
+  "orgName": "Tufts University",
+  "orgKey": "tufts-university-medford-ma",
+  "orgCity": "Medford, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1911-medicine-305",
+  "orgName": "Uppsala University",
+  "orgKey": "uppsala-university-uppsala",
+  "orgCity": "Uppsala",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1907-medicine-300",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2012-economics-882",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-economics-882",
+  "orgName": "Harvard Business School",
+  "orgKey": "harvard-business-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1998-economics-719",
+  "orgName": "Trinity College",
+  "orgKey": "trinity-college-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1956-medicine-360",
+  "orgName": "Columbia University Division, Cardio-Pulmonary Laboratory, Bellevue Hospital",
+  "orgKey": "columbia-university-division-cardio-pulmonary-laboratory-bellevue-hospital-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-physics-849",
+  "orgName": "University of Manchester",
+  "orgKey": "university-of-manchester-manchester",
+  "orgCity": "Manchester",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1965-medicine-381",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2020-physics-990",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1963-medicine-377",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1977-medicine-412",
+  "orgName": "Veterans Administration Hospital",
+  "orgKey": "veterans-administration-hospital-new-orleans-la",
+  "orgCity": "New Orleans, LA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2006-medicine-802",
+  "orgName": "Stanford University School of Medicine",
+  "orgKey": "stanford-university-school-of-medicine-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-economics-926",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2023-physics-1028",
+  "orgName": "Lund University",
+  "orgKey": "lund-university-lund",
+  "orgCity": "Lund",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2003-physics-768",
+  "orgName": "University of Illinois",
+  "orgKey": "university-of-illinois-urbana-il",
+  "orgCity": "Urbana, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-physics-1014",
+  "orgName": "University of Vienna",
+  "orgKey": "university-of-vienna-vienna",
+  "orgCity": "Vienna",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "2022-physics-1014",
+  "orgName": "Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",
+  "orgKey": "institute-for-quantum-optics-and-quantum-information-austrian-academy-of-sciences-vienna",
+  "orgCity": "Vienna",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1974-physics-101",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1952-chemistry-214",
+  "orgName": "National Institute for Medical Research",
+  "orgKey": "national-institute-for-medical-research-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1922-medicine-311",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2021-medicine-998",
+  "orgName": "Scripps Research",
+  "orgKey": "scripps-research-la-jolla-ca",
+  "orgCity": "La Jolla, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-medicine-998",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-chemistry-891",
+  "orgName": "University of Southern California",
+  "orgKey": "university-of-southern-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1948-chemistry-208",
+  "orgName": "Uppsala University",
+  "orgKey": "uppsala-university-uppsala",
+  "orgCity": "Uppsala",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1978-physics-111",
+  "orgName": "Bell Laboratories",
+  "orgKey": "bell-laboratories-holmdel-nj",
+  "orgCity": "Holmdel, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-physics-960",
+  "orgName": "Bell Laboratories",
+  "orgKey": "bell-laboratories-holmdel-nj",
+  "orgCity": "Holmdel, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-physics-920",
+  "orgName": "Queen's University",
+  "orgKey": "queen-s-university-kingston",
+  "orgCity": "Kingston",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1927-physics-33",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1929-chemistry-186",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1959-medicine-368",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-physics-119",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1945-chemistry-203",
+  "orgName": "University of Helsinki",
+  "orgKey": "university-of-helsinki-helsinki",
+  "orgCity": "Helsinki",
+  "orgCountryIso3": "FIN"
+ },
+ {
+  "awardKey": "2000-medicine-722",
+  "orgName": "Göteborg University",
+  "orgKey": "goteborg-university-gothenburg",
+  "orgCity": "Gothenburg",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1920-medicine-310",
+  "orgName": "Copenhagen University",
+  "orgKey": "copenhagen-university-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "2004-chemistry-780",
+  "orgName": "Technion - Israel Institute of Technology",
+  "orgKey": "technion-israel-institute-of-technology-haifa",
+  "orgCity": "Haifa",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "2015-chemistry-923",
+  "orgName": "University of North Carolina",
+  "orgKey": "university-of-north-carolina-chapel-hill-nc",
+  "orgCity": "Chapel Hill, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1983-medicine-428",
+  "orgName": "Cold Spring Harbor Laboratory",
+  "orgKey": "cold-spring-harbor-laboratory-cold-spring-harbor-ny",
+  "orgCity": "Cold Spring Harbor, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-physics-942",
+  "orgName": "LIGO/VIRGO Collaboration",
+  "orgKey": "ligo-virgo-collaboration"
+ },
+ {
+  "awardKey": "2017-physics-942",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2005-medicine-789",
+  "orgName": "NHMRC Helicobacter pylori Research Laboratory, QEII Medical Centre",
+  "orgKey": "nhmrc-helicobacter-pylori-research-laboratory-qeii-medical-centre-nedlands",
+  "orgCity": "Nedlands",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "2005-medicine-789",
+  "orgName": "University of Western Australia",
+  "orgKey": "university-of-western-australia-perth",
+  "orgCity": "Perth",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "1976-medicine-409",
+  "orgName": "The Institute for Cancer Research",
+  "orgKey": "the-institute-for-cancer-research-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1980-medicine-419",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-economics-1021",
+  "orgName": "The Brookings Institution",
+  "orgKey": "the-brookings-institution-washington-d-c",
+  "orgCity": "Washington, D.C.",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-physics-103",
+  "orgName": "Nordita",
+  "orgKey": "nordita-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "2016-economics-936",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1982-medicine-426",
+  "orgName": "Karolinska Institutet",
+  "orgKey": "karolinska-institutet-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2021-chemistry-1002",
+  "orgName": "Max-Planck-Institut für Kohlenforschung",
+  "orgKey": "max-planck-institut-fur-kohlenforschung-mulheim-an-der-ruhr",
+  "orgCity": "Mülheim an der Ruhr",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2016-chemistry-933",
+  "orgName": "University of Groningen",
+  "orgKey": "university-of-groningen-groningen",
+  "orgCity": "Groningen",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1947-medicine-345",
+  "orgName": "Instituto de Biologia y Medicina Experimental (Institute for Biology and Experimental Medicine)",
+  "orgKey": "instituto-de-biologia-y-medicina-experimental-institute-for-biology-and-experimental-medicine-buenos-aires",
+  "orgCity": "Buenos Aires",
+  "orgCountryIso3": "ARG"
+ },
+ {
+  "awardKey": "1991-medicine-445",
+  "orgName": "Max-Planck-Institut für medizinische Forschung",
+  "orgKey": "max-planck-institut-fur-medizinische-forschung-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1977-economics-689",
+  "orgName": "Stockholm School of Economics",
+  "orgKey": "stockholm-school-of-economics-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1994-physics-145",
+  "orgName": "McMaster University",
+  "orgKey": "mcmaster-university-hamilton-ontario",
+  "orgCity": "Hamilton, Ontario",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1973-physics-99",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2012-chemistry-879",
+  "orgName": "Stanford University School of Medicine",
+  "orgKey": "stanford-university-school-of-medicine-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-physics-865",
+  "orgName": "Australian National University",
+  "orgKey": "australian-national-university-weston-creek",
+  "orgCity": "Weston Creek",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "2011-medicine-861",
+  "orgName": "University of Texas Southwestern Medical Center at Dallas",
+  "orgKey": "university-of-texas-southwestern-medical-center-at-dallas-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-medicine-861",
+  "orgName": "The Scripps Research Institute",
+  "orgKey": "the-scripps-research-institute-la-jolla-ca",
+  "orgCity": "La Jolla, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1984-chemistry-261",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1976-physics-105",
+  "orgName": "Stanford Linear Accelerator Center",
+  "orgKey": "stanford-linear-accelerator-center-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1927-physics-34",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1906-medicine-298",
+  "orgName": "Pavia University",
+  "orgKey": "pavia-university-pavia",
+  "orgCity": "Pavia",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1931-chemistry-189",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1931-chemistry-189",
+  "orgName": "I.G. Farbenindustrie A.G.",
+  "orgKey": "i-g-farbenindustrie-a-g-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1947-medicine-343",
+  "orgName": "Washington University",
+  "orgKey": "washington-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1936-physics-43",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-physics-740",
+  "orgName": "University of Colorado, JILA",
+  "orgKey": "university-of-colorado-jila-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1984-physics-124",
+  "orgName": "CERN",
+  "orgKey": "cern-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2009-medicine-836",
+  "orgName": "Johns Hopkins University School of Medicine",
+  "orgKey": "johns-hopkins-university-school-of-medicine-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-chemistry-1015",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-chemistry-1015",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-physics-55",
+  "orgName": "Bristol University",
+  "orgKey": "bristol-university-bristol",
+  "orgCity": "Bristol",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1984-medicine-431",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1966-medicine-384",
+  "orgName": "University of Chicago, Ben May Laboratory for Cancer Research",
+  "orgKey": "university-of-chicago-ben-may-laboratory-for-cancer-research-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1920-physics-25",
+  "orgName": "Bureau International des Poids et Mesures (International Bureau of Weights and Measures)",
+  "orgKey": "bureau-international-des-poids-et-mesures-international-bureau-of-weights-and-measures-sevres",
+  "orgCity": "Sèvres",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1917-physics-22",
+  "orgName": "Edinburgh University",
+  "orgKey": "edinburgh-university-edinburgh",
+  "orgCity": "Edinburgh",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1964-physics-81",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1987-chemistry-269",
+  "orgName": "Du Pont",
+  "orgKey": "du-pont-wilmington-de",
+  "orgCity": "Wilmington, DE",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-physics-838",
+  "orgName": "Standard Telecommunication Laboratories",
+  "orgKey": "standard-telecommunication-laboratories-harlow",
+  "orgCity": "Harlow",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2009-physics-838",
+  "orgName": "Chinese University of Hong Kong",
+  "orgKey": "chinese-university-of-hong-kong-hong-kong",
+  "orgCity": "Hong Kong",
+  "orgCountryIso3": "CHN"
+ },
+ {
+  "awardKey": "2020-medicine-987",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1928-medicine-318",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-tunis",
+  "orgCity": "Tunis",
+  "orgCountryIso3": "TUN"
+ },
+ {
+  "awardKey": "1913-medicine-307",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1957-physics-68",
+  "orgName": "Institute for Advanced Study",
+  "orgKey": "institute-for-advanced-study-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1929-medicine-319",
+  "orgName": "Utrecht University",
+  "orgKey": "utrecht-university-utrecht",
+  "orgCity": "Utrecht",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1972-chemistry-241",
+  "orgName": "National Institutes of Health",
+  "orgKey": "national-institutes-of-health-bethesda-md",
+  "orgCity": "Bethesda, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1974-medicine-404",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1974-medicine-404",
+  "orgName": "Université Catholique de Louvain",
+  "orgKey": "universite-catholique-de-louvain-louvain",
+  "orgCity": "Louvain",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "1995-medicine-453",
+  "orgName": "Max-Planck-Institut für Entwicklungsbiologie",
+  "orgKey": "max-planck-institut-fur-entwicklungsbiologie-tubingen",
+  "orgCity": "Tübingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2010-economics-858",
+  "orgName": "London School of Economics and Political Science",
+  "orgKey": "london-school-of-economics-and-political-science-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2011-economics-873",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-physics-153",
+  "orgName": "Collège de France",
+  "orgKey": "college-de-france-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1997-physics-153",
+  "orgName": "École Normale Supérieure",
+  "orgKey": "ecole-normale-superieure-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2023-economics-1034",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-physics-146",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1937-physics-44",
+  "orgName": "Bell Telephone Laboratories",
+  "orgKey": "bell-telephone-laboratories-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-economics-772",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-san-diego-ca",
+  "orgCity": "San Diego, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1938-medicine-333",
+  "orgName": "Ghent University",
+  "orgKey": "ghent-university-ghent",
+  "orgCity": "Ghent",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "2006-medicine-803",
+  "orgName": "University of Massachusetts Medical School",
+  "orgKey": "university-of-massachusetts-medical-school-worcester-ma",
+  "orgCity": "Worcester, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1976-medicine-410",
+  "orgName": "National Institutes of Health",
+  "orgKey": "national-institutes-of-health-bethesda-md",
+  "orgCity": "Bethesda, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-economics-857",
+  "orgName": "Northwestern University",
+  "orgKey": "northwestern-university-evanston-il",
+  "orgCity": "Evanston, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-economics-857",
+  "orgName": "Aarhus University",
+  "orgKey": "aarhus-university-aarhus",
+  "orgCity": "Aarhus",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "2011-chemistry-867",
+  "orgName": "Technion - Israel Institute of Technology",
+  "orgKey": "technion-israel-institute-of-technology-haifa",
+  "orgCity": "Haifa",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "1957-medicine-363",
+  "orgName": "Istituto Superiore di Sanità (Chief Institute of Public Health)",
+  "orgKey": "istituto-superiore-di-sanita-chief-institute-of-public-health-rome",
+  "orgCity": "Rome",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1998-physics-157",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2002-economics-759",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2000-economics-733",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-medicine-415",
+  "orgName": "Johns Hopkins University School of Medicine",
+  "orgKey": "johns-hopkins-university-school-of-medicine-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-economics-1044",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-chemistry-1039",
+  "orgName": "University of Washington",
+  "orgKey": "university-of-washington-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-chemistry-1039",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-medicine-406",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-economics-1007",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-medicine-423",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-physics-776",
+  "orgName": "University of California, Kavli Institute for Theoretical Physics",
+  "orgKey": "university-of-california-kavli-institute-for-theoretical-physics-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2016-physics-928",
+  "orgName": "University of Washington",
+  "orgKey": "university-of-washington-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-physics-877",
+  "orgName": "National Institute of Standards and Technology",
+  "orgKey": "national-institute-of-standards-and-technology-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-physics-877",
+  "orgName": "University of Colorado",
+  "orgKey": "university-of-colorado-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-medicine-997",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-physics-149",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-chemistry-1003",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-chemistry-1040",
+  "orgName": "Google DeepMind",
+  "orgKey": "google-deepmind-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1971-physics-93",
+  "orgName": "Imperial College",
+  "orgKey": "imperial-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1969-chemistry-237",
+  "orgName": "Imperial College",
+  "orgKey": "imperial-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1956-medicine-362",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-physics-975",
+  "orgName": "University of Geneva",
+  "orgKey": "university-of-geneva-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2019-physics-975",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1960-physics-74",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1987-chemistry-267",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-physics-962",
+  "orgName": "University of Waterloo",
+  "orgKey": "university-of-waterloo-waterloo",
+  "orgCity": "Waterloo",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1964-chemistry-230",
+  "orgName": "University of Oxford, Royal Society",
+  "orgKey": "university-of-oxford-royal-society-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1996-physics-150",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-economics-1022",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1993-economics-710",
+  "orgName": "Washington University",
+  "orgKey": "washington-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2023-medicine-1025",
+  "orgName": "Penn Institute for RNA Innovations, University of Pennsylvania",
+  "orgKey": "penn-institute-for-rna-innovations-university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1986-chemistry-264",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-medicine-443",
+  "orgName": "Fred Hutchinson Cancer Research Center",
+  "orgKey": "fred-hutchinson-cancer-research-center-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1952-physics-59",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1971-medicine-397",
+  "orgName": "Vanderbilt University",
+  "orgKey": "vanderbilt-university-nashville-tn",
+  "orgCity": "Nashville, TN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1932-medicine-324",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1992-medicine-446",
+  "orgName": "University of Washington",
+  "orgKey": "university-of-washington-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2006-economics-807",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1907-chemistry-166",
+  "orgName": "Landwirtschaftliche Hochschule (Agricultural College)",
+  "orgKey": "landwirtschaftliche-hochschule-agricultural-college-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2014-medicine-905",
+  "orgName": "Norwegian University of Science and Technology (NTNU)",
+  "orgKey": "norwegian-university-of-science-and-technology-ntnu-trondheim",
+  "orgCity": "Trondheim",
+  "orgCountryIso3": "NOR"
+ },
+ {
+  "awardKey": "1943-medicine-336",
+  "orgName": "Saint Louis University",
+  "orgKey": "saint-louis-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-medicine-452",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-medicine-349",
+  "orgName": "Mayo Clinic",
+  "orgKey": "mayo-clinic-rochester-mn",
+  "orgCity": "Rochester, MN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-economics-787",
+  "orgName": "Arizona State University",
+  "orgKey": "arizona-state-university-tempe-az",
+  "orgCity": "Tempe, AZ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-economics-787",
+  "orgName": "Federal Reserve Bank of Minneapolis",
+  "orgKey": "federal-reserve-bank-of-minneapolis-minneapolis-mn",
+  "orgCity": "Minneapolis, MN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1958-medicine-365",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1947-physics-52",
+  "orgName": "Department of Scientific and Industrial Research",
+  "orgKey": "department-of-scientific-and-industrial-research-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1992-medicine-447",
+  "orgName": "University of Washington",
+  "orgKey": "university-of-washington-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1951-chemistry-212",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1949-medicine-348",
+  "orgName": "University of Lisbon",
+  "orgKey": "university-of-lisbon-lisbon",
+  "orgCity": "Lisbon",
+  "orgCountryIso3": "PRT"
+ },
+ {
+  "awardKey": "1949-medicine-348",
+  "orgName": "Neurological Institute",
+  "orgKey": "neurological-institute-lisbon",
+  "orgCity": "Lisbon",
+  "orgCountryIso3": "PRT"
+ },
+ {
+  "awardKey": "2010-chemistry-852",
+  "orgName": "Purdue University",
+  "orgKey": "purdue-university-west-lafayette-in",
+  "orgCity": "West Lafayette, IN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-chemistry-275",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-economics-846",
+  "orgName": "Indiana University",
+  "orgKey": "indiana-university-bloomington-in",
+  "orgCity": "Bloomington, IN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-economics-846",
+  "orgName": "Arizona State University",
+  "orgKey": "arizona-state-university-tempe-az",
+  "orgCity": "Tempe, AZ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-medicine-835",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1902-chemistry-161",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1901-medicine-293",
+  "orgName": "Marburg University",
+  "orgKey": "marburg-university-marburg",
+  "orgCity": "Marburg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1959-physics-72",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-chemistry-991",
+  "orgName": "Max Planck Unit for the Science of Pathogens",
+  "orgKey": "max-planck-unit-for-the-science-of-pathogens-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1938-physics-46",
+  "orgName": "Rome University",
+  "orgKey": "rome-university-rome",
+  "orgCity": "Rome",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "2014-chemistry-909",
+  "orgName": "Janelia Research Campus, Howard Hughes Medical Institute",
+  "orgKey": "janelia-research-campus-howard-hughes-medical-institute-ashburn-va",
+  "orgCity": "Ashburn, VA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-physics-738",
+  "orgName": "University of Colorado, JILA",
+  "orgKey": "university-of-colorado-jila-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-medicine-454",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2000-medicine-724",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2007-economics-821",
+  "orgName": "Institute for Advanced Study",
+  "orgKey": "institute-for-advanced-study-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1939-physics-47",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1908-chemistry-167",
+  "orgName": "Victoria University",
+  "orgKey": "victoria-university-manchester",
+  "orgCity": "Manchester",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1951-physics-57",
+  "orgName": "Trinity College",
+  "orgKey": "trinity-college-dublin",
+  "orgCity": "Dublin",
+  "orgCountryIso3": "IRL"
+ },
+ {
+  "awardKey": "1945-medicine-340",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1973-chemistry-244",
+  "orgName": "Technical University",
+  "orgKey": "technical-university-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1986-physics-127",
+  "orgName": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+  "orgKey": "fritz-haber-institut-der-max-planck-gesellschaft-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1991-medicine-444",
+  "orgName": "Max-Planck-Institut für Biophysikalische Chemie",
+  "orgKey": "max-planck-institut-fur-biophysikalische-chemie-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1933-physics-39",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2019-economics-983",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-economics-894",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1963-physics-78",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2016-physics-929",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-chemistry-283",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-irvine-ca",
+  "orgCity": "Irvine, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1952-physics-58",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1964-medicine-379",
+  "orgName": "Max-Planck-Institut für Zellchemie",
+  "orgKey": "max-planck-institut-fur-zellchemie-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1909-physics-14",
+  "orgName": "Strasbourg University",
+  "orgKey": "strasbourg-university-strasbourg",
+  "orgCity": "Strasbourg",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2023-physics-1027",
+  "orgName": "Max Planck Institute of Quantum Optics",
+  "orgKey": "max-planck-institute-of-quantum-optics-garching",
+  "orgCity": "Garching",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2023-physics-1027",
+  "orgName": "Ludwig-Maximilians-Universität München",
+  "orgKey": "ludwig-maximilians-universitat-munchen-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1998-medicine-460",
+  "orgName": "University of Texas Medical School at Houston",
+  "orgKey": "university-of-texas-medical-school-at-houston-houston-tx",
+  "orgCity": "Houston, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-economics-786",
+  "orgName": "Carnegie Mellon University",
+  "orgKey": "carnegie-mellon-university-pittsburgh-pa",
+  "orgCity": "Pittsburgh, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-economics-786",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-chemistry-963",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1962-medicine-372",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2026-physics-1064",
+  "orgName": "University of Wisconsin–Madison",
+  "orgKey": "university-of-wisconsinmadison-madison-wi",
+  "orgCity": "Madison, WI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1922-chemistry-180",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1985-economics-699",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-physics-887",
+  "orgName": "Université Libre de Bruxelles",
+  "orgKey": "universite-libre-de-bruxelles-brussels",
+  "orgCity": "Brussels",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "1965-medicine-380",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2008-medicine-824",
+  "orgName": "Regulation of Retroviral Infections Unit, Virology Department, Institut Pasteur",
+  "orgKey": "regulation-of-retroviral-infections-unit-virology-department-institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2004-physics-778",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-medicine-1048",
+  "orgName": "Sonoma Biotherapeutics",
+  "orgKey": "sonoma-biotherapeutics-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1935-chemistry-193",
+  "orgName": "Institut du Radium",
+  "orgKey": "institut-du-radium-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1954-medicine-358",
+  "orgName": "Western Reserve University",
+  "orgKey": "western-reserve-university-cleveland-oh",
+  "orgCity": "Cleveland, OH",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1923-medicine-313",
+  "orgName": "University of Toronto",
+  "orgKey": "university-of-toronto-toronto",
+  "orgCity": "Toronto",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1995-physics-148",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-irvine-ca",
+  "orgCity": "Irvine, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1958-chemistry-222",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1980-chemistry-222",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1921-chemistry-179",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1931-chemistry-190",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1931-chemistry-190",
+  "orgName": "I.G. Farbenindustrie A.G.",
+  "orgKey": "i-g-farbenindustrie-a-g-mannheim-rheinau",
+  "orgCity": "Mannheim-Rheinau",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1953-physics-60",
+  "orgName": "Groningen University",
+  "orgKey": "groningen-university-groningen",
+  "orgCity": "Groningen",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1918-chemistry-177",
+  "orgName": "Kaiser-Wilhelm-Institut (now Fritz-Haber-Institut) für physikalische Chemie und Electrochemie",
+  "orgKey": "kaiser-wilhelm-institut-now-fritz-haber-institut-fur-physikalische-chemie-und-electrochemie-berlin-dahlem",
+  "orgCity": "Berlin-Dahlem",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1953-medicine-355",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1953-medicine-355",
+  "orgName": "Massachusetts General Hospital",
+  "orgKey": "massachusetts-general-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1923-chemistry-181",
+  "orgName": "Graz University",
+  "orgKey": "graz-university-graz",
+  "orgCity": "Graz",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1908-physics-12",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1992-economics-708",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-medicine-1036",
+  "orgName": "Massachusetts General Hospital",
+  "orgKey": "massachusetts-general-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-medicine-1036",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-physics-1038",
+  "orgName": "University of Toronto",
+  "orgKey": "university-of-toronto-toronto",
+  "orgCity": "Toronto",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1973-chemistry-245",
+  "orgName": "Imperial College",
+  "orgKey": "imperial-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2026-medicine-1063",
+  "orgName": "University of Würzburg",
+  "orgKey": "university-of-wurzburg-wurzburg",
+  "orgCity": "Würzburg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1961-medicine-371",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-chemistry-253",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2001-economics-744",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-chemistry-280",
+  "orgName": "University of Southern California",
+  "orgKey": "university-of-southern-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1958-medicine-364",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1980-medicine-421",
+  "orgName": "Jackson Laboratory",
+  "orgKey": "jackson-laboratory-bar-harbor-me",
+  "orgCity": "Bar Harbor, ME",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1943-chemistry-201",
+  "orgName": "Stockholm University",
+  "orgKey": "stockholm-university-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1974-medicine-405",
+  "orgName": "Yale University, School of Medicine",
+  "orgKey": "yale-university-school-of-medicine-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-physics-840",
+  "orgName": "Bell Laboratories",
+  "orgKey": "bell-laboratories-murray-hill-nj",
+  "orgCity": "Murray Hill, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2006-physics-805",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-medicine-439",
+  "orgName": "Wellcome Research Laboratories",
+  "orgKey": "wellcome-research-laboratories-research-triangle-park-nc",
+  "orgCity": "Research Triangle Park, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1934-medicine-326",
+  "orgName": "University of Rochester",
+  "orgKey": "university-of-rochester-rochester-ny",
+  "orgCity": "Rochester, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1982-economics-696",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-chemistry-964",
+  "orgName": "University of Missouri",
+  "orgKey": "university-of-missouri-columbia",
+  "orgCity": "Columbia",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1937-physics-45",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1967-chemistry-235",
+  "orgName": "Royal Institution of Great Britain",
+  "orgKey": "royal-institution-of-great-britain-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1934-medicine-327",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1967-medicine-387",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1992-physics-142",
+  "orgName": "École Supérieure de Physique et Chimie",
+  "orgKey": "ecole-superieure-de-physique-et-chimie-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1992-physics-142",
+  "orgName": "CERN",
+  "orgKey": "cern-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1984-medicine-430",
+  "orgName": "Basel Institute for Immunology",
+  "orgKey": "basel-institute-for-immunology-basel",
+  "orgCity": "Basel",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1972-medicine-398",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1983-economics-697",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-physics-961",
+  "orgName": "École Polytechnique",
+  "orgKey": "ecole-polytechnique-palaiseau",
+  "orgCity": "Palaiseau",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2018-physics-961",
+  "orgName": "University of Michigan",
+  "orgKey": "university-of-michigan-ann-arbor-mi",
+  "orgCity": "Ann Arbor, MI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1999-physics-158",
+  "orgName": "Utrecht University",
+  "orgKey": "utrecht-university-utrecht",
+  "orgCity": "Utrecht",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1986-physics-128",
+  "orgName": "IBM Zurich Research Laboratory",
+  "orgKey": "ibm-zurich-research-laboratory-ruschlikon",
+  "orgCity": "Rüschlikon",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1939-medicine-334",
+  "orgName": "Munster University",
+  "orgKey": "munster-university-munster",
+  "orgCity": "Munster",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2007-chemistry-816",
+  "orgName": "Fritz-Haber-Institut der Max-Planck-Gesellschaft",
+  "orgKey": "fritz-haber-institut-der-max-planck-gesellschaft-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1971-chemistry-240",
+  "orgName": "National Research Council of Canada",
+  "orgKey": "national-research-council-of-canada-ottawa",
+  "orgCity": "Ottawa",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "1988-medicine-438",
+  "orgName": "Wellcome Research Laboratories",
+  "orgKey": "wellcome-research-laboratories-research-triangle-park-nc",
+  "orgCity": "Research Triangle Park, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1947-medicine-344",
+  "orgName": "Washington University",
+  "orgKey": "washington-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-physics-1001",
+  "orgName": "Sapienza University of Rome",
+  "orgKey": "sapienza-university-of-rome-rome",
+  "orgCity": "Rome",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1963-chemistry-229",
+  "orgName": "Institute of Technology",
+  "orgKey": "institute-of-technology-milan",
+  "orgCity": "Milan",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1951-chemistry-213",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-medicine-418",
+  "orgName": "Central Research Laboratories, EMI",
+  "orgKey": "central-research-laboratories-emi-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2019-medicine-972",
+  "orgName": "Johns Hopkins University",
+  "orgKey": "johns-hopkins-university-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1909-physics-13",
+  "orgName": "Marconi Wireless Telegraph Co. Ltd.",
+  "orgKey": "marconi-wireless-telegraph-co-ltd-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2021-economics-1009",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1999-medicine-461",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1999-medicine-461",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1912-physics-17",
+  "orgName": "Swedish Gas-Accumulator Co.",
+  "orgKey": "swedish-gas-accumulator-co-lidingo-stockholm",
+  "orgCity": "Lidingö, Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1925-physics-31",
+  "orgName": "Halle University",
+  "orgKey": "halle-university-halle",
+  "orgCity": "Halle",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2004-physics-777",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1968-medicine-389",
+  "orgName": "University of Wisconsin",
+  "orgKey": "university-of-wisconsin-madison-wi",
+  "orgCity": "Madison, WI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2002-medicine-751",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-medicine-416",
+  "orgName": "Johns Hopkins University School of Medicine",
+  "orgKey": "johns-hopkins-university-school-of-medicine-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1970-physics-91",
+  "orgName": "Royal Institute of Technology",
+  "orgKey": "royal-institute-of-technology-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1967-physics-88",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1930-chemistry-188",
+  "orgName": "Technische Hochschule (Institute of Technology)",
+  "orgKey": "technische-hochschule-institute-of-technology-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1989-physics-136",
+  "orgName": "University of Washington",
+  "orgKey": "university-of-washington-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1953-medicine-354",
+  "orgName": "Sheffield University",
+  "orgKey": "sheffield-university-sheffield",
+  "orgCity": "Sheffield",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1935-medicine-329",
+  "orgName": "University of Freiburg im Breisgau",
+  "orgKey": "university-of-freiburg-im-breisgau-breisgau",
+  "orgCity": "Breisgau",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1929-chemistry-187",
+  "orgName": "Stockholm University",
+  "orgKey": "stockholm-university-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2008-medicine-823",
+  "orgName": "German Cancer Research Center",
+  "orgKey": "german-cancer-research-center-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1934-chemistry-192",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1989-medicine-441",
+  "orgName": "University of California School of Medicine",
+  "orgKey": "university-of-california-school-of-medicine-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-economics-704",
+  "orgName": "City University of New York",
+  "orgKey": "city-university-of-new-york-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-chemistry-272",
+  "orgName": "Max-Planck-Institut für Biophysik",
+  "orgKey": "max-planck-institut-fur-biophysik-frankfurt-on-the-main",
+  "orgCity": "Frankfurt-on-the-Main",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2020-medicine-985",
+  "orgName": "National Institutes of Health",
+  "orgKey": "national-institutes-of-health-bethesda-md",
+  "orgCity": "Bethesda, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1913-physics-18",
+  "orgName": "Leiden University",
+  "orgKey": "leiden-university-leiden",
+  "orgCity": "Leiden",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1986-physics-129",
+  "orgName": "IBM Zurich Research Laboratory",
+  "orgKey": "ibm-zurich-research-laboratory-ruschlikon",
+  "orgCity": "Rüschlikon",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1927-chemistry-184",
+  "orgName": "Munich University",
+  "orgKey": "munich-university-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1902-physics-2",
+  "orgName": "Leiden University",
+  "orgKey": "leiden-university-leiden",
+  "orgCity": "Leiden",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "2026-chemistry-1065",
+  "orgName": "Universit&eacute; Paris-Sud",
+  "orgKey": "universit-eacute-paris-sud-orsay",
+  "orgCity": "Orsay",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1903-physics-4",
+  "orgName": "École Polytechnique",
+  "orgKey": "ecole-polytechnique-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1906-chemistry-165",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1943-medicine-335",
+  "orgName": "Polytechnic Institute",
+  "orgKey": "polytechnic-institute-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "1983-chemistry-260",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-physics-139",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1985-chemistry-262",
+  "orgName": "The Medical Foundation of Buffalo",
+  "orgKey": "the-medical-foundation-of-buffalo-buffalo-ny",
+  "orgCity": "Buffalo, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-chemistry-252",
+  "orgName": "Purdue University",
+  "orgKey": "purdue-university-west-lafayette-in",
+  "orgCity": "West Lafayette, IN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2000-physics-727",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1944-medicine-338",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-economics-691",
+  "orgName": "Carnegie Mellon University",
+  "orgKey": "carnegie-mellon-university-pittsburgh-pa",
+  "orgCity": "Pittsburgh, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1946-medicine-342",
+  "orgName": "Indiana University",
+  "orgKey": "indiana-university-bloomington-in",
+  "orgCity": "Bloomington, IN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1953-chemistry-216",
+  "orgName": "University of Freiburg",
+  "orgKey": "university-of-freiburg-breisgau",
+  "orgCity": "Breisgau",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1953-chemistry-216",
+  "orgName": "Staatliches Institut für makromolekulare Chemie (State Research Institute for Macromolecular Chemistry), Freiburg",
+  "orgKey": "staatliches-institut-fur-makromolekulare-chemie-state-research-institute-for-macromolecular-chemistry-freiburg-breisgau",
+  "orgCity": "Breisgau",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2000-chemistry-731",
+  "orgName": "University of Tsukuba",
+  "orgKey": "university-of-tsukuba-tsukuba",
+  "orgCity": "Tsukuba",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1949-physics-54",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1949-physics-54",
+  "orgName": "Kyoto University",
+  "orgKey": "kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2014-physics-907",
+  "orgName": "Nagoya University",
+  "orgKey": "nagoya-university-nagoya",
+  "orgCity": "Nagoya",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1998-physics-156",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-medicine-408",
+  "orgName": "University of Wisconsin",
+  "orgKey": "university-of-wisconsin-madison-wi",
+  "orgCity": "Madison, WI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1955-medicine-359",
+  "orgName": "Karolinska Institutet, Nobel Medical Institute",
+  "orgKey": "karolinska-institutet-nobel-medical-institute-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1958-physics-71",
+  "orgName": "Lomonosov Moscow State University",
+  "orgKey": "lomonosov-moscow-state-university-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1958-physics-71",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1958-physics-721",
+  "orgName": "Lomonosov Moscow State University",
+  "orgKey": "lomonosov-moscow-state-university-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1958-physics-721",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1908-medicine-301",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1977-chemistry-250",
+  "orgName": "Université Libre de Bruxelles",
+  "orgKey": "universite-libre-de-bruxelles-brussels",
+  "orgCity": "Brussels",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "1977-chemistry-250",
+  "orgName": "University of Texas",
+  "orgKey": "university-of-texas-austin-tx",
+  "orgCity": "Austin, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1935-chemistry-194",
+  "orgName": "Institut du Radium",
+  "orgKey": "institut-du-radium-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1932-chemistry-191",
+  "orgName": "General Electric Company",
+  "orgKey": "general-electric-company-schenectady-ny",
+  "orgCity": "Schenectady, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-chemistry-781",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-irvine-ca",
+  "orgCity": "Irvine, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2014-physics-906",
+  "orgName": "Meijo University",
+  "orgKey": "meijo-university-nagoya",
+  "orgCity": "Nagoya",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2014-physics-906",
+  "orgName": "Nagoya University",
+  "orgKey": "nagoya-university-nagoya",
+  "orgCity": "Nagoya",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1944-physics-49",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1904-medicine-296",
+  "orgName": "Military Medical Academy",
+  "orgKey": "military-medical-academy-st-petersburg",
+  "orgCity": "St. Petersburg",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1973-physics-98",
+  "orgName": "General Electric Company",
+  "orgKey": "general-electric-company-schenectady-ny",
+  "orgCity": "Schenectady, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1987-physics-130",
+  "orgName": "IBM Zurich Research Laboratory",
+  "orgKey": "ibm-zurich-research-laboratory-ruschlikon",
+  "orgCity": "Rüschlikon",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1963-physics-80",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1989-medicine-440",
+  "orgName": "University of California School of Medicine",
+  "orgKey": "university-of-california-school-of-medicine-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2016-physics-930",
+  "orgName": "Brown University",
+  "orgKey": "brown-university-providence-ri",
+  "orgCity": "Providence, RI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1906-physics-10",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2000-physics-728",
+  "orgName": "Texas Instruments",
+  "orgKey": "texas-instruments-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-physics-134",
+  "orgName": "CERN",
+  "orgKey": "cern-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2009-medicine-837",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-medicine-837",
+  "orgName": "Massachusetts General Hospital",
+  "orgKey": "massachusetts-general-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-medicine-837",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1901-chemistry-160",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2017-chemistry-944",
+  "orgName": "University of Lausanne",
+  "orgKey": "university-of-lausanne-lausanne",
+  "orgCity": "Lausanne",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1965-medicine-382",
+  "orgName": "Institut Pasteur",
+  "orgKey": "institut-pasteur-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1996-economics-715",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2024-economics-1046",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1946-chemistry-204",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1935-physics-41",
+  "orgName": "Liverpool University",
+  "orgKey": "liverpool-university-liverpool",
+  "orgCity": "Liverpool",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1980-physics-116",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1977-economics-690",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2013-medicine-884",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1925-physics-30",
+  "orgName": "Goettingen University",
+  "orgKey": "goettingen-university-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2000-economics-732",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1986-economics-700",
+  "orgName": "Center for Study of Public Choice",
+  "orgKey": "center-for-study-of-public-choice-fairfax-va",
+  "orgCity": "Fairfax, VA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-medicine-958",
+  "orgName": "Parker Institute for Cancer Immunotherapy",
+  "orgKey": "parker-institute-for-cancer-immunotherapy-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-medicine-958",
+  "orgName": "University of Texas MD Anderson Cancer Center",
+  "orgKey": "university-of-texas-md-anderson-cancer-center-houston-tx",
+  "orgCity": "Houston, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-physics-973",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-physics-104",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-economics-695",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1962-medicine-373",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1969-economics-678",
+  "orgName": "The Netherlands School of Economics",
+  "orgKey": "the-netherlands-school-of-economics-rotterdam",
+  "orgCity": "Rotterdam",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1959-chemistry-223",
+  "orgName": "Polarographic Institute of the Czechoslovak Academy of Science",
+  "orgKey": "polarographic-institute-of-the-czechoslovak-academy-of-science-prague",
+  "orgCity": "Prague",
+  "orgCountryIso3": "CZE"
+ },
+ {
+  "awardKey": "1926-physics-32",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1980-medicine-420",
+  "orgName": "Université de Paris, Laboratoire Immuno-Hématologie",
+  "orgKey": "universite-de-paris-laboratoire-immuno-hematologie-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2014-economics-915",
+  "orgName": "Toulouse School of Economics (TSE)",
+  "orgKey": "toulouse-school-of-economics-tse-toulouse",
+  "orgCity": "Toulouse",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1987-chemistry-268",
+  "orgName": "Université Louis Pasteur",
+  "orgKey": "universite-louis-pasteur-strasbourg",
+  "orgCity": "Strasbourg",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1987-chemistry-268",
+  "orgName": "Collège de France",
+  "orgKey": "college-de-france-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2016-chemistry-931",
+  "orgName": "University of Strasbourg",
+  "orgKey": "university-of-strasbourg-strasbourg",
+  "orgCity": "Strasbourg",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2017-medicine-938",
+  "orgName": "University of Maine",
+  "orgKey": "university-of-maine-maine-me",
+  "orgCity": "Maine, ME",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-chemistry-992",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-chemistry-289",
+  "orgName": "Aarhus University",
+  "orgKey": "aarhus-university-aarhus",
+  "orgCity": "Aarhus",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "1990-physics-138",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1985-chemistry-263",
+  "orgName": "US Naval Research Laboratory",
+  "orgKey": "us-naval-research-laboratory-washington-d-c",
+  "orgCity": "Washington, D.C.",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-chemistry-945",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-economics-1058",
+  "orgName": "Northwestern University",
+  "orgKey": "northwestern-university-evanston-il",
+  "orgCity": "Evanston, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-economics-1058",
+  "orgName": "Eitan Berglas School of Economics, Tel Aviv University",
+  "orgKey": "eitan-berglas-school-of-economics-tel-aviv-university-tel-aviv",
+  "orgCity": "Tel Aviv",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "1988-chemistry-270",
+  "orgName": "University of Texas Southwestern Medical Center at Dallas",
+  "orgKey": "university-of-texas-southwestern-medical-center-at-dallas-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-chemistry-270",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1910-physics-15",
+  "orgName": "Amsterdam University",
+  "orgKey": "amsterdam-university-amsterdam",
+  "orgCity": "Amsterdam",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1926-medicine-316",
+  "orgName": "Copenhagen University",
+  "orgKey": "copenhagen-university-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "1919-physics-24",
+  "orgName": "Greifswald University",
+  "orgKey": "greifswald-university-greifswald",
+  "orgCity": "Greifswald",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2002-chemistry-756",
+  "orgName": "Virginia Commonwealth University",
+  "orgKey": "virginia-commonwealth-university-richmond-va",
+  "orgCity": "Richmond, VA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-chemistry-976",
+  "orgName": "University of Texas",
+  "orgKey": "university-of-texas-austin-tx",
+  "orgCity": "Austin, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1956-physics-66",
+  "orgName": "University of Illinois",
+  "orgKey": "university-of-illinois-urbana-il",
+  "orgCity": "Urbana, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-physics-66",
+  "orgName": "University of Illinois",
+  "orgKey": "university-of-illinois-urbana-il",
+  "orgCity": "Urbana, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-economics-711",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1962-chemistry-227",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2006-physics-804",
+  "orgName": "NASA Goddard Space Flight Center",
+  "orgKey": "nasa-goddard-space-flight-center-greenbelt-md",
+  "orgCity": "Greenbelt, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1986-chemistry-266",
+  "orgName": "University of Toronto",
+  "orgKey": "university-of-toronto-toronto",
+  "orgCity": "Toronto",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "2025-physics-1050",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-physics-1013",
+  "orgName": "J.F. Clauser & Assoc.",
+  "orgKey": "j-f-clauser-assoc-walnut-creek-ca",
+  "orgCity": "Walnut Creek, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1951-physics-56",
+  "orgName": "Atomic Energy Research Establishment",
+  "orgKey": "atomic-energy-research-establishment-harwell-berkshire",
+  "orgCity": "Harwell, Berkshire",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1975-chemistry-247",
+  "orgName": "University of Sussex",
+  "orgKey": "university-of-sussex-brighton",
+  "orgCity": "Brighton",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2002-medicine-752",
+  "orgName": "The Wellcome Trust Sanger Institute",
+  "orgKey": "the-wellcome-trust-sanger-institute-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1997-chemistry-288",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1954-medicine-356",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1954-medicine-356",
+  "orgName": "Research Division of Infectious Diseases, Children's Medical Center",
+  "orgKey": "research-division-of-infectious-diseases-children-s-medical-center-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-economics-712",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1946-chemistry-205",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1977-physics-109",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-physics-1037",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-chemistry-1041",
+  "orgName": "Google DeepMind",
+  "orgKey": "google-deepmind-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2005-physics-792",
+  "orgName": "University of Colorado, JILA",
+  "orgKey": "university-of-colorado-jila-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2005-physics-792",
+  "orgName": "National Institute of Standards and Technology",
+  "orgKey": "national-institute-of-standards-and-technology-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-physics-1052",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-physics-1052",
+  "orgName": "Qolab",
+  "orgKey": "qolab-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1923-medicine-314",
+  "orgName": "University of Toronto",
+  "orgKey": "university-of-toronto-toronto",
+  "orgCity": "Toronto",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "2014-medicine-903",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1998-chemistry-291",
+  "orgName": "Northwestern University",
+  "orgKey": "northwestern-university-evanston-il",
+  "orgCity": "Evanston, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-economics-681",
+  "orgName": "All Souls College",
+  "orgKey": "all-souls-college-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1982-medicine-427",
+  "orgName": "The Wellcome Research Laboratories",
+  "orgKey": "the-wellcome-research-laboratories-beckenham",
+  "orgCity": "Beckenham",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1990-medicine-442",
+  "orgName": "Brigham and Women's Hospital",
+  "orgKey": "brigham-and-women-s-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-economics-746",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1944-medicine-337",
+  "orgName": "Washington University",
+  "orgKey": "washington-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1993-physics-144",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1985-medicine-433",
+  "orgName": "University of Texas Southwestern Medical Center at Dallas",
+  "orgKey": "university-of-texas-southwestern-medical-center-at-dallas-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-economics-1008",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1958-medicine-366",
+  "orgName": "University of Wisconsin",
+  "orgKey": "university-of-wisconsin-madison-wi",
+  "orgCity": "Madison, WI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-medicine-862",
+  "orgName": "University of Strasbourg",
+  "orgKey": "university-of-strasbourg-strasbourg",
+  "orgCity": "Strasbourg",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1919-medicine-309",
+  "orgName": "Brussels University",
+  "orgKey": "brussels-university-brussels",
+  "orgCity": "Brussels",
+  "orgCountryIso3": "BEL"
+ },
+ {
+  "awardKey": "1965-physics-85",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1970-medicine-396",
+  "orgName": "National Institutes of Health",
+  "orgKey": "national-institutes-of-health-bethesda-md",
+  "orgCity": "Bethesda, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1927-medicine-317",
+  "orgName": "Vienna University",
+  "orgKey": "vienna-university-vienna",
+  "orgCity": "Vienna",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1987-physics-131",
+  "orgName": "IBM Zurich Research Laboratory",
+  "orgKey": "ibm-zurich-research-laboratory-ruschlikon",
+  "orgCity": "Rüschlikon",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2001-chemistry-743",
+  "orgName": "The Scripps Research Institute",
+  "orgKey": "the-scripps-research-institute-la-jolla-ca",
+  "orgCity": "La Jolla, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-chemistry-743",
+  "orgName": "Scripps Research",
+  "orgKey": "scripps-research-la-jolla-ca",
+  "orgCity": "La Jolla, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-physics-120",
+  "orgName": "Uppsala University",
+  "orgKey": "uppsala-university-uppsala",
+  "orgCity": "Uppsala",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2026-medicine-1061",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2026-medicine-1061",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1930-medicine-321",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1973-medicine-400",
+  "orgName": "Zoologisches Institut der Universität München",
+  "orgKey": "zoologisches-institut-der-universitat-munchen-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1963-chemistry-228",
+  "orgName": "Max-Planck-Institut für Kohlenforschung",
+  "orgKey": "max-planck-institut-fur-kohlenforschung-mulheim-an-der-ruhr",
+  "orgCity": "Mülheim an der Ruhr",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2023-medicine-1024",
+  "orgName": "Szeged University",
+  "orgKey": "szeged-university-szeged",
+  "orgCity": "Szeged",
+  "orgCountryIso3": "HUN"
+ },
+ {
+  "awardKey": "2023-medicine-1024",
+  "orgName": "University of Pennsylvania",
+  "orgKey": "university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1967-medicine-386",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-chemistry-257",
+  "orgName": "Kyoto University",
+  "orgKey": "kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1982-physics-121",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-economics-682",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2026-chemistry-1066",
+  "orgName": "Tokyo University of Science",
+  "orgKey": "tokyo-university-of-science-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2017-physics-943",
+  "orgName": "LIGO/VIRGO Collaboration",
+  "orgKey": "ligo-virgo-collaboration"
+ },
+ {
+  "awardKey": "2017-physics-943",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-physics-1000",
+  "orgName": "Max Planck Institute for Meteorology",
+  "orgKey": "max-planck-institute-for-meteorology-hamburg",
+  "orgCity": "Hamburg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1985-physics-126",
+  "orgName": "Max-Planck-Institut für Festkörperforschung",
+  "orgKey": "max-planck-institut-fur-festkorperforschung-stuttgart",
+  "orgCity": "Stuttgart",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2002-chemistry-757",
+  "orgName": "Shimadzu Corp.",
+  "orgKey": "shimadzu-corp-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1964-medicine-378",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1973-medicine-401",
+  "orgName": "Konrad-Lorenz-Institut der Österreichischen Akademie der Wissen­schaften, Forschungsstelle für Ethologie",
+  "orgKey": "konrad-lorenz-institut-der-osterreichischen-akademie-der-wissenschaften-forschungsstelle-fur-ethologie-altenberg-grunau-im-almtal",
+  "orgCity": "Altenberg; Grünau im Almtal",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1973-medicine-401",
+  "orgName": "Max-Planck-Institut für Verhaltensphysiologie",
+  "orgKey": "max-planck-institut-fur-verhaltensphysiologie-seewiesen",
+  "orgCity": "Seewiesen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2010-physics-850",
+  "orgName": "University of Manchester",
+  "orgKey": "university-of-manchester-manchester",
+  "orgCity": "Manchester",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1950-chemistry-211",
+  "orgName": "Cologne University",
+  "orgKey": "cologne-university-cologne",
+  "orgCity": "Cologne",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2002-chemistry-758",
+  "orgName": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)",
+  "orgKey": "eidgenossische-technische-hochschule-swiss-federal-institute-of-technology-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2002-chemistry-758",
+  "orgName": "The Scripps Research Institute",
+  "orgKey": "the-scripps-research-institute-la-jolla-ca",
+  "orgCity": "La Jolla, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1968-chemistry-236",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-economics-895",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1915-physics-21",
+  "orgName": "Victoria University",
+  "orgKey": "victoria-university-manchester",
+  "orgCity": "Manchester",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1980-economics-694",
+  "orgName": "University of Pennsylvania",
+  "orgKey": "university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-medicine-735",
+  "orgName": "Fred Hutchinson Cancer Research Center",
+  "orgKey": "fred-hutchinson-cancer-research-center-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1973-physics-97",
+  "orgName": "IBM Thomas J. Watson Research Center",
+  "orgKey": "ibm-thomas-j-watson-research-center-yorktown-heights-ny",
+  "orgCity": "Yorktown Heights, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-physics-132",
+  "orgName": "Fermi National Accelerator Laboratory",
+  "orgKey": "fermi-national-accelerator-laboratory-batavia-il",
+  "orgCity": "Batavia, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-physics-95",
+  "orgName": "Brown University",
+  "orgKey": "brown-university-providence-ri",
+  "orgCity": "Providence, RI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2007-economics-820",
+  "orgName": "University of Minnesota",
+  "orgKey": "university-of-minnesota-minneapolis-mn",
+  "orgCity": "Minneapolis, MN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1975-economics-686",
+  "orgName": "Academy of Sciences",
+  "orgKey": "academy-of-sciences-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1939-chemistry-200",
+  "orgName": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)",
+  "orgKey": "eidgenossische-technische-hochschule-swiss-federal-institute-of-technology-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1962-physics-77",
+  "orgName": "Academy of Sciences",
+  "orgKey": "academy-of-sciences-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "2004-medicine-775",
+  "orgName": "Fred Hutchinson Cancer Research Center",
+  "orgKey": "fred-hutchinson-cancer-research-center-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1954-chemistry-217",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1962-peace-217",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-economics-883",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1904-physics-8",
+  "orgName": "Royal Institution of Great Britain",
+  "orgKey": "royal-institution-of-great-britain-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1957-chemistry-221",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2023-chemistry-1030",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1929-physics-36",
+  "orgName": "Sorbonne University, Institut Henri Poincaré",
+  "orgKey": "sorbonne-university-institut-henri-poincare-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1998-medicine-459",
+  "orgName": "University of California School of Medicine",
+  "orgKey": "university-of-california-school-of-medicine-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1970-physics-92",
+  "orgName": "University of Grenoble",
+  "orgKey": "university-of-grenoble-grenoble",
+  "orgCity": "Grenoble",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1907-peace-472",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2008-medicine-825",
+  "orgName": "World Foundation for AIDS Research and Prevention",
+  "orgKey": "world-foundation-for-aids-research-and-prevention-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1968-physics-89",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1970-chemistry-239",
+  "orgName": "Institute for Biochemical Research",
+  "orgKey": "institute-for-biochemical-research-buenos-aires",
+  "orgCity": "Buenos Aires",
+  "orgCountryIso3": "ARG"
+ },
+ {
+  "awardKey": "2019-chemistry-977",
+  "orgName": "Binghamton University, State University of New York",
+  "orgKey": "binghamton-university-state-university-of-new-york-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-physics-827",
+  "orgName": "High Energy Accelerator Research Organization (KEK)",
+  "orgKey": "high-energy-accelerator-research-organization-kek-tsukuba",
+  "orgCity": "Tsukuba",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1967-chemistry-233",
+  "orgName": "Max-Planck-Institut für Physikalische Chemie",
+  "orgKey": "max-planck-institut-fur-physikalische-chemie-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1924-physics-29",
+  "orgName": "Uppsala University",
+  "orgKey": "uppsala-university-uppsala",
+  "orgCity": "Uppsala",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1963-physics-79",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-san-diego-ca",
+  "orgCity": "San Diego, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1911-chemistry-6",
+  "orgName": "Sorbonne University",
+  "orgKey": "sorbonne-university-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1995-chemistry-282",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2007-medicine-811",
+  "orgName": "University of Utah",
+  "orgKey": "university-of-utah-salt-lake-city-ut",
+  "orgCity": "Salt Lake City, UT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2007-medicine-811",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1968-medicine-390",
+  "orgName": "National Institutes of Health",
+  "orgKey": "national-institutes-of-health-bethesda-md",
+  "orgCity": "Bethesda, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-chemistry-830",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-chemistry-889",
+  "orgName": "Université de Strasbourg",
+  "orgKey": "universite-de-strasbourg-strasbourg",
+  "orgCity": "Strasbourg",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2013-chemistry-889",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-physics-147",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-medicine-451",
+  "orgName": "National Institute of Environmental Health Sciences",
+  "orgKey": "national-institute-of-environmental-health-sciences-research-triangle-park-nc",
+  "orgCity": "Research Triangle Park, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1974-physics-100",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2025-medicine-1047",
+  "orgName": "Institute for Systems Biology",
+  "orgKey": "institute-for-systems-biology-seattle-wa",
+  "orgCity": "Seattle, WA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2002-physics-754",
+  "orgName": "University of Tokyo",
+  "orgKey": "university-of-tokyo-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1988-economics-702",
+  "orgName": "École Nationale Supérieur des Mines de Paris",
+  "orgKey": "ecole-nationale-superieur-des-mines-de-paris-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1962-medicine-374",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1954-physics-61",
+  "orgName": "Edinburgh University",
+  "orgKey": "edinburgh-university-edinburgh",
+  "orgCity": "Edinburgh",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1969-medicine-391",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1962-chemistry-226",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1918-physics-23",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1951-medicine-352",
+  "orgName": "Laboratories of the Division of Medicine and Public Health, Rockefeller Foundation",
+  "orgKey": "laboratories-of-the-division-of-medicine-and-public-health-rockefeller-foundation-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1914-physics-19",
+  "orgName": "Frankfurt-on-the-Main University",
+  "orgKey": "frankfurt-on-the-main-university-frankfurt-on-the-main",
+  "orgCity": "Frankfurt-on-the-Main",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2014-medicine-904",
+  "orgName": "Norwegian University of Science and Technology (NTNU)",
+  "orgKey": "norwegian-university-of-science-and-technology-ntnu-trondheim",
+  "orgCity": "Trondheim",
+  "orgCountryIso3": "NOR"
+ },
+ {
+  "awardKey": "1961-chemistry-225",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-physics-133",
+  "orgName": "Digital Pathways, Inc.",
+  "orgKey": "digital-pathways-inc-mountain-view-ca",
+  "orgCity": "Mountain View, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-economics-705",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-medicine-986",
+  "orgName": "University of Alberta",
+  "orgKey": "university-of-alberta-edmonton",
+  "orgCity": "Edmonton",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "2019-economics-984",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-chemistry-890",
+  "orgName": "Stanford University School of Medicine",
+  "orgKey": "stanford-university-school-of-medicine-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-medicine-939",
+  "orgName": "Brandeis University",
+  "orgKey": "brandeis-university-waltham-ma",
+  "orgCity": "Waltham, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-medicine-939",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1985-medicine-432",
+  "orgName": "University of Texas Southwestern Medical Center at Dallas",
+  "orgKey": "university-of-texas-southwestern-medical-center-at-dallas-dallas-tx",
+  "orgCity": "Dallas, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1993-chemistry-279",
+  "orgName": "University of British Columbia",
+  "orgKey": "university-of-british-columbia-vancouver",
+  "orgCity": "Vancouver",
+  "orgCountryIso3": "CAN"
+ },
+ {
+  "awardKey": "2017-medicine-940",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2026-economics-1070",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-physics-1051",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-physics-1051",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-physics-1051",
+  "orgName": "Google Quantum AI",
+  "orgKey": "google-quantum-ai-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-physics-974",
+  "orgName": "University of Geneva",
+  "orgKey": "university-of-geneva-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1976-economics-688",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-chemistry-1016",
+  "orgName": "University of Copenhagen",
+  "orgKey": "university-of-copenhagen-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "2023-chemistry-1029",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1969-physics-90",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-economics-718",
+  "orgName": "Long Term Capital Management",
+  "orgKey": "long-term-capital-management-greenwich-ct",
+  "orgCity": "Greenwich, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1931-peace-497",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1981-physics-118",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1964-physics-82",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1922-physics-27",
+  "orgName": "Copenhagen University",
+  "orgKey": "copenhagen-university-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "1984-medicine-429",
+  "orgName": "Basel Institute for Immunology",
+  "orgKey": "basel-institute-for-immunology-basel",
+  "orgCity": "Basel",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1903-medicine-295",
+  "orgName": "Finsen Medical Light Institute",
+  "orgKey": "finsen-medical-light-institute-copenhagen",
+  "orgCity": "Copenhagen",
+  "orgCountryIso3": "DNK"
+ },
+ {
+  "awardKey": "1973-medicine-402",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1956-chemistry-220",
+  "orgName": "Institute for Chemical Physics of the Academy of Sciences of the USSR",
+  "orgKey": "institute-for-chemical-physics-of-the-academy-of-sciences-of-the-ussr-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1956-chemistry-220",
+  "orgName": "Lomonosov Moscow State University",
+  "orgKey": "lomonosov-moscow-state-university-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1989-physics-135",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1937-chemistry-196",
+  "orgName": "Birmingham University",
+  "orgKey": "birmingham-university-birmingham",
+  "orgCity": "Birmingham",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1969-chemistry-238",
+  "orgName": "University of Oslo",
+  "orgKey": "university-of-oslo-oslo",
+  "orgCity": "Oslo",
+  "orgCountryIso3": "NOR"
+ },
+ {
+  "awardKey": "2009-economics-847",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2016-economics-935",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2007-medicine-813",
+  "orgName": "University of North Carolina",
+  "orgKey": "university-of-north-carolina-chapel-hill-nc",
+  "orgCity": "Chapel Hill, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-chemistry-1055",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-chemistry-829",
+  "orgName": "Marine Biological Laboratory (MBL)",
+  "orgKey": "marine-biological-laboratory-mbl-woods-hole-ma",
+  "orgCity": "Woods Hole, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-chemistry-829",
+  "orgName": "Boston University Medical School",
+  "orgKey": "boston-university-medical-school-massachusetts-ma",
+  "orgCity": "Massachusetts, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-chemistry-210",
+  "orgName": "Kiel University",
+  "orgKey": "kiel-university-kiel",
+  "orgCity": "Kiel",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1944-chemistry-202",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-chemie-berlin-dahlem",
+  "orgCity": "Berlin-Dahlem",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1936-medicine-331",
+  "orgName": "Graz University",
+  "orgKey": "graz-university-graz",
+  "orgCity": "Graz",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1922-medicine-312",
+  "orgName": "Kiel University",
+  "orgKey": "kiel-university-kiel",
+  "orgCity": "Kiel",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1943-physics-48",
+  "orgName": "Carnegie Institute of Technology",
+  "orgKey": "carnegie-institute-of-technology-pittsburgh-pa",
+  "orgCity": "Pittsburgh, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1910-chemistry-169",
+  "orgName": "Goettingen University",
+  "orgKey": "goettingen-university-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1931-medicine-322",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biologie",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-biologie-berlin-dahlem",
+  "orgCity": "Berlin-Dahlem",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1959-physics-73",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1928-physics-35",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1948-physics-53",
+  "orgName": "Victoria University",
+  "orgKey": "victoria-university-manchester",
+  "orgCity": "Manchester",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1970-economics-679",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1933-physics-40",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1980-chemistry-254",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-medicine-764",
+  "orgName": "University of Illinois",
+  "orgKey": "university-of-illinois-urbana-il",
+  "orgCity": "Urbana, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-chemistry-287",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1908-medicine-302",
+  "orgName": "Goettingen University",
+  "orgKey": "goettingen-university-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1908-medicine-302",
+  "orgName": "Königliches Institut für experimentelle Therapie (Royal Institute for Experimental Therapy)",
+  "orgKey": "konigliches-institut-fur-experimentelle-therapie-royal-institute-for-experimental-therapy-frankfurt-on-the-main",
+  "orgCity": "Frankfurt-on-the-Main",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2000-medicine-723",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-chemistry-281",
+  "orgName": "Max-Planck-Institut für Chemie",
+  "orgKey": "max-planck-institut-fur-chemie-mainz",
+  "orgCity": "Mainz",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1974-chemistry-246",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1937-chemistry-197",
+  "orgName": "University of Zurich",
+  "orgKey": "university-of-zurich-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2008-economics-834",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-economics-969",
+  "orgName": "NYU Stern School of Business",
+  "orgKey": "nyu-stern-school-of-business-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-chemistry-922",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute-durham-nc",
+  "orgCity": "Durham, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-chemistry-922",
+  "orgName": "Duke University School of Medicine",
+  "orgKey": "duke-university-school-of-medicine-durham-nc",
+  "orgCity": "Durham, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1948-medicine-346",
+  "orgName": "Laboratorium der Farben-Fabriken J.R. Geigy A.G. (Laboratory of the J.R. Geigy Dye-Factory Co.)",
+  "orgKey": "laboratorium-der-farben-fabriken-j-r-geigy-a-g-laboratory-of-the-j-r-geigy-dye-factory-co-basel",
+  "orgCity": "Basel",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2020-economics-995",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1912-chemistry-173",
+  "orgName": "Toulouse University",
+  "orgKey": "toulouse-university-toulouse",
+  "orgCity": "Toulouse",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1958-physics-70",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1946-physics-51",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-economics-856",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-chemistry-769",
+  "orgName": "Johns Hopkins University School of Medicine",
+  "orgKey": "johns-hopkins-university-school-of-medicine-baltimore-md",
+  "orgCity": "Baltimore, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-medicine-455",
+  "orgName": "St. Jude Children's Research Hospital",
+  "orgKey": "st-jude-children-s-research-hospital-memphis-tn",
+  "orgCity": "Memphis, TN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1936-chemistry-195",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1936-chemistry-195",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-physik-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2007-physics-815",
+  "orgName": "Forschungszentrum J&uuml;lich",
+  "orgKey": "forschungszentrum-j-uuml-lich-julich",
+  "orgCity": "Jülich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2026-medicine-1062",
+  "orgName": "Humboldt University of Berlin",
+  "orgKey": "humboldt-university-of-berlin-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2013-physics-888",
+  "orgName": "University of Edinburgh",
+  "orgKey": "university-of-edinburgh-edinburgh",
+  "orgCity": "Edinburgh",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2025-economics-1060",
+  "orgName": "Brown University",
+  "orgKey": "brown-university-providence-ri",
+  "orgCity": "Providence, RI",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1960-medicine-370",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1978-chemistry-251",
+  "orgName": "Glynn Research Laboratories",
+  "orgKey": "glynn-research-laboratories-bodmin",
+  "orgCity": "Bodmin",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1966-medicine-383",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2022-economics-1023",
+  "orgName": "Washington University",
+  "orgKey": "washington-university-st-louis-mo",
+  "orgCity": "St. Louis, MO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-medicine-351",
+  "orgName": "Mayo Clinic",
+  "orgKey": "mayo-clinic-rochester-mn",
+  "orgCity": "Rochester, MN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1977-physics-107",
+  "orgName": "Bell Telephone Laboratories",
+  "orgKey": "bell-telephone-laboratories-murray-hill-nj",
+  "orgCity": "Murray Hill, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1905-physics-9",
+  "orgName": "Kiel University",
+  "orgKey": "kiel-university-kiel",
+  "orgCity": "Kiel",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2025-economics-1059",
+  "orgName": "Collège de France",
+  "orgKey": "college-de-france-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2025-economics-1059",
+  "orgName": "INSEAD",
+  "orgKey": "insead-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2025-economics-1059",
+  "orgName": "London School of Economics and Political Science",
+  "orgKey": "london-school-of-economics-and-political-science-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1993-medicine-449",
+  "orgName": "Massachusetts Institute of Technology (MIT), Center for Cancer Research",
+  "orgKey": "massachusetts-institute-of-technology-mit-center-for-cancer-research-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2023-physics-1026",
+  "orgName": "The Ohio State University",
+  "orgKey": "the-ohio-state-university-columbus-oh",
+  "orgCity": "Columbus, OH",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1903-physics-5",
+  "orgName": "École municipale de physique et de chimie industrielles (Municipal School of Industrial Physics and Chemistry)",
+  "orgKey": "ecole-municipale-de-physique-et-de-chimie-industrielles-municipal-school-of-industrial-physics-and-chemistry-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1991-physics-141",
+  "orgName": "Collège de France",
+  "orgKey": "college-de-france-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1902-physics-3",
+  "orgName": "Amsterdam University",
+  "orgKey": "amsterdam-university-amsterdam",
+  "orgCity": "Amsterdam",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1955-physics-64",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-physics-110",
+  "orgName": "Academy of Sciences",
+  "orgKey": "academy-of-sciences-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1969-economics-677",
+  "orgName": "University of Oslo",
+  "orgKey": "university-of-oslo-oslo",
+  "orgCity": "Oslo",
+  "orgCountryIso3": "NOR"
+ },
+ {
+  "awardKey": "1967-medicine-385",
+  "orgName": "Karolinska Institutet",
+  "orgKey": "karolinska-institutet-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2017-physics-941",
+  "orgName": "LIGO/VIRGO Collaboration",
+  "orgKey": "ligo-virgo-collaboration"
+ },
+ {
+  "awardKey": "2017-physics-941",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-peace-511",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-medicine-863",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-medicine-885",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-medicine-885",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2002-physics-753",
+  "orgName": "University of Pennsylvania",
+  "orgKey": "university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-physics-989",
+  "orgName": "Max Planck Institute for Extraterrestrial Physics",
+  "orgKey": "max-planck-institute-for-extraterrestrial-physics-garching",
+  "orgCity": "Garching",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2020-physics-989",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1994-economics-713",
+  "orgName": "Rheinische Friedrich-Wilhelms-Universität",
+  "orgKey": "rheinische-friedrich-wilhelms-universitat-bonn",
+  "orgCity": "Bonn",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1975-medicine-407",
+  "orgName": "Imperial Cancer Research Fund Laboratory",
+  "orgKey": "imperial-cancer-research-fund-laboratory-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2002-physics-755",
+  "orgName": "Associated Universities Inc.",
+  "orgKey": "associated-universities-inc-washington-d-c",
+  "orgCity": "Washington, D.C.",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2004-medicine-774",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-chemistry-286",
+  "orgName": "Rice University",
+  "orgKey": "rice-university-houston-tx",
+  "orgCity": "Houston, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-physics-140",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-chemistry-851",
+  "orgName": "University of Delaware",
+  "orgKey": "university-of-delaware",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-economics-949",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2017-chemistry-946",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1993-medicine-448",
+  "orgName": "New England Biolabs",
+  "orgKey": "new-england-biolabs-beverly-ma",
+  "orgCity": "Beverly, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1938-chemistry-198",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Medizinische Forschung",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-medizinische-forschung-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1938-chemistry-198",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1952-chemistry-215",
+  "orgName": "Rowett Research Institute",
+  "orgKey": "rowett-research-institute-bucksburn-scotland",
+  "orgCity": "Bucksburn (Scotland)",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1965-physics-86",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1991-chemistry-276",
+  "orgName": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)",
+  "orgKey": "eidgenossische-technische-hochschule-swiss-federal-institute-of-technology-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2005-chemistry-796",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-chemistry-1054",
+  "orgName": "University of Melbourne",
+  "orgKey": "university-of-melbourne-melbourne",
+  "orgCity": "Melbourne",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "1984-economics-698",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1915-chemistry-176",
+  "orgName": "Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie",
+  "orgKey": "kaiser-wilhelm-institut-now-max-planck-institut-fur-chemie-berlin-dahlem",
+  "orgCity": "Berlin-Dahlem",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1915-chemistry-176",
+  "orgName": "Friedrich-Wilhelms-Universität",
+  "orgKey": "friedrich-wilhelms-universitat-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1925-chemistry-182",
+  "orgName": "Goettingen University",
+  "orgKey": "goettingen-university-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1986-medicine-435",
+  "orgName": "Institute of Cell Biology of the C.N.R.",
+  "orgKey": "institute-of-cell-biology-of-the-c-n-r-rome",
+  "orgCity": "Rome",
+  "orgCountryIso3": "ITA"
+ },
+ {
+  "awardKey": "1981-chemistry-258",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1923-physics-28",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1998-physics-155",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-economics-996",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1965-chemistry-231",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1914-medicine-308",
+  "orgName": "Vienna University",
+  "orgKey": "vienna-university-vienna",
+  "orgCity": "Vienna",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1997-economics-717",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-physics-151",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2026-economics-1069",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1995-economics-714",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-chemistry-284",
+  "orgName": "Rice University",
+  "orgKey": "rice-university-houston-tx",
+  "orgCity": "Houston, TX",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-economics-771",
+  "orgName": "New York University",
+  "orgKey": "new-york-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1998-medicine-458",
+  "orgName": "SUNY Health Science Center",
+  "orgKey": "suny-health-science-center-brooklyn-ny",
+  "orgCity": "Brooklyn, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2010-medicine-848",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2005-chemistry-795",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1961-physics-75",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-chemistry-271",
+  "orgName": "Max-Planck-Institut für Biochemie",
+  "orgKey": "max-planck-institut-fur-biochemie-martinsried",
+  "orgCity": "Martinsried",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2005-economics-799",
+  "orgName": "University of Jerusalem, Center for RationalityHebrew",
+  "orgKey": "university-of-jerusalem-center-for-rationalityhebrew-jerusalem",
+  "orgCity": "Jerusalem",
+  "orgCountryIso3": "ISR"
+ },
+ {
+  "awardKey": "2012-chemistry-878",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-chemistry-878",
+  "orgName": "Duke University Medical Center",
+  "orgKey": "duke-university-medical-center-durham-nc",
+  "orgCity": "Durham, NC",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-economics-896",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1905-medicine-297",
+  "orgName": "Institute for Infectious Diseases",
+  "orgKey": "institute-for-infectious-diseases-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1987-economics-701",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1999-economics-720",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1966-chemistry-232",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-physics-96",
+  "orgName": "University of Pennsylvania",
+  "orgKey": "university-of-pennsylvania-philadelphia-pa",
+  "orgCity": "Philadelphia, PA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1993-economics-709",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1968-medicine-388",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-physics-112",
+  "orgName": "Bell Laboratories",
+  "orgKey": "bell-laboratories-holmdel-nj",
+  "orgCity": "Holmdel, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-chemistry-770",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-chemistry-770",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-medicine-399",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2007-economics-822",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2006-chemistry-806",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1977-medicine-411",
+  "orgName": "The Salk Institute",
+  "orgKey": "the-salk-institute-san-diego-ca",
+  "orgCity": "San Diego, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2020-physics-988",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1981-medicine-422",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-chemistry-831",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-san-diego-ca",
+  "orgCity": "San Diego, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-chemistry-831",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-medicine-456",
+  "orgName": "University of Zurich, Institute of Experimental Immunology",
+  "orgKey": "university-of-zurich-institute-of-experimental-immunology-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1967-chemistry-234",
+  "orgName": "Institute of Physical Chemistry",
+  "orgKey": "institute-of-physical-chemistry-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1991-economics-707",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1902-medicine-294",
+  "orgName": "University College",
+  "orgKey": "university-college-liverpool",
+  "orgCity": "Liverpool",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1977-medicine-413",
+  "orgName": "Veterans Administration Hospital",
+  "orgKey": "veterans-administration-hospital-bronx-ny",
+  "orgCity": "Bronx, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2005-physics-791",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1961-physics-76",
+  "orgName": "Technical University",
+  "orgKey": "technical-university-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1961-physics-76",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1992-chemistry-277",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1993-physics-143",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-chemistry-742",
+  "orgName": "Nagoya University",
+  "orgKey": "nagoya-university-nagoya",
+  "orgCity": "Nagoya",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1969-medicine-393",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1976-physics-106",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1906-medicine-299",
+  "orgName": "Madrid University",
+  "orgKey": "madrid-university-madrid",
+  "orgCity": "Madrid",
+  "orgCountryIso3": "ESP"
+ },
+ {
+  "awardKey": "2015-medicine-917",
+  "orgName": "Kitasato University",
+  "orgKey": "kitasato-university-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2011-physics-864",
+  "orgName": "Lawrence Berkeley National Laboratory",
+  "orgKey": "lawrence-berkeley-national-laboratory-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-physics-864",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1952-medicine-353",
+  "orgName": "Rutgers University",
+  "orgKey": "rutgers-university-new-brunswick-nj",
+  "orgCity": "New Brunswick, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2012-physics-876",
+  "orgName": "Collège de France",
+  "orgKey": "college-de-france-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2012-physics-876",
+  "orgName": "École Normale Supérieure",
+  "orgKey": "ecole-normale-superieure-paris",
+  "orgCity": "Paris",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1959-medicine-367",
+  "orgName": "New York University, College of Medicine",
+  "orgKey": "new-york-university-college-of-medicine-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-physics-113",
+  "orgName": "Harvard University, Lyman Laboratory",
+  "orgKey": "harvard-university-lyman-laboratory-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2025-medicine-1049",
+  "orgName": "The University of Osaka",
+  "orgKey": "the-university-of-osaka-osaka",
+  "orgCity": "Osaka",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2012-medicine-875",
+  "orgName": "Kyoto University",
+  "orgKey": "kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2012-medicine-875",
+  "orgName": "Gladstone Institutes",
+  "orgKey": "gladstone-institutes-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2014-physics-908",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1989-chemistry-273",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-economics-1045",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1971-economics-680",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1984-physics-125",
+  "orgName": "CERN",
+  "orgKey": "cern-geneva",
+  "orgCity": "Geneva",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1965-physics-84",
+  "orgName": "Tokyo University of Education",
+  "orgKey": "tokyo-university-of-education-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1945-medicine-339",
+  "orgName": "London University",
+  "orgKey": "london-university-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1979-economics-693",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1970-medicine-394",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1930-physics-37",
+  "orgName": "Calcutta University",
+  "orgKey": "calcutta-university-calcutta",
+  "orgCity": "Calcutta",
+  "orgCountryIso3": "IND"
+ },
+ {
+  "awardKey": "1932-medicine-323",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1956-chemistry-219",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1960-medicine-369",
+  "orgName": "Walter and Eliza Hall Institute for Medical Research",
+  "orgKey": "walter-and-eliza-hall-institute-for-medical-research-melbourne",
+  "orgCity": "Melbourne",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "1929-medicine-320",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2018-chemistry-965",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1996-chemistry-285",
+  "orgName": "University of Sussex",
+  "orgKey": "university-of-sussex-brighton",
+  "orgCity": "Brighton",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1936-medicine-330",
+  "orgName": "National Institute for Medical Research",
+  "orgKey": "national-institute-for-medical-research-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1945-medicine-341",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2016-chemistry-932",
+  "orgName": "Northwestern University",
+  "orgKey": "northwestern-university-evanston-il",
+  "orgCity": "Evanston, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1988-medicine-437",
+  "orgName": "London University, King's College Hospital Medical School",
+  "orgKey": "london-university-king-s-college-hospital-medical-school-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2012-medicine-874",
+  "orgName": "Gurdon Institute",
+  "orgKey": "gurdon-institute-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1963-medicine-375",
+  "orgName": "Australian National University",
+  "orgKey": "australian-national-university-canberra",
+  "orgCity": "Canberra",
+  "orgCountryIso3": "AUS"
+ },
+ {
+  "awardKey": "2007-medicine-812",
+  "orgName": "Cardiff University",
+  "orgKey": "cardiff-university-cardiff",
+  "orgCity": "Cardiff",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1977-physics-108",
+  "orgName": "University of Cambridge",
+  "orgKey": "university-of-cambridge-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2001-medicine-737",
+  "orgName": "Imperial Cancer Research Fund",
+  "orgKey": "imperial-cancer-research-fund-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2019-medicine-971",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2019-medicine-971",
+  "orgName": "Francis Crick Institute",
+  "orgKey": "francis-crick-institute-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2003-medicine-765",
+  "orgName": "University of Nottingham, School of Physics and Astronomy",
+  "orgKey": "university-of-nottingham-school-of-physics-and-astronomy-nottingham",
+  "orgCity": "Nottingham",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1947-chemistry-207",
+  "orgName": "University of Oxford",
+  "orgKey": "university-of-oxford-oxford",
+  "orgCity": "Oxford",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1904-chemistry-163",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1972-chemistry-242",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-medicine-457",
+  "orgName": "University of California School of Medicine",
+  "orgKey": "university-of-california-school-of-medicine-san-francisco-ca",
+  "orgCity": "San Francisco, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1986-medicine-434",
+  "orgName": "Vanderbilt University School of Medicine",
+  "orgKey": "vanderbilt-university-school-of-medicine-nashville-tn",
+  "orgCity": "Nashville, TN",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2014-chemistry-910",
+  "orgName": "Max Planck Institute for Biophysical Chemistry",
+  "orgKey": "max-planck-institute-for-biophysical-chemistry-gottingen",
+  "orgCity": "Göttingen",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2014-chemistry-910",
+  "orgName": "German Cancer Research Center",
+  "orgKey": "german-cancer-research-center-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1997-physics-152",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-physics-115",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1983-physics-122",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1982-medicine-425",
+  "orgName": "Karolinska Institutet",
+  "orgKey": "karolinska-institutet-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2025-chemistry-1053",
+  "orgName": "Kyoto University",
+  "orgKey": "kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1987-medicine-436",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1903-chemistry-162",
+  "orgName": "Stockholm University",
+  "orgKey": "stockholm-university-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "2022-medicine-1011",
+  "orgName": "Max Planck Institute for Evolutionary Anthropology",
+  "orgKey": "max-planck-institute-for-evolutionary-anthropology-leipzig",
+  "orgCity": "Leipzig",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2022-medicine-1011",
+  "orgName": "Okinawa Institute of Science and Technology",
+  "orgKey": "okinawa-institute-of-science-and-technology-okinawa",
+  "orgCity": "Okinawa",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2022-medicine-1011",
+  "orgName": "Leipzig University",
+  "orgKey": "leipzig-university-leipzig",
+  "orgCity": "Leipzig",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2002-medicine-750",
+  "orgName": "The Molecular Sciences Institute",
+  "orgKey": "the-molecular-sciences-institute-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2021-physics-999",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1950-medicine-350",
+  "orgName": "Basel University",
+  "orgKey": "basel-university-basel",
+  "orgCity": "Basel",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2015-physics-919",
+  "orgName": "University of Tokyo",
+  "orgKey": "university-of-tokyo-kashiwa",
+  "orgCity": "Kashiwa",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2018-medicine-959",
+  "orgName": "Kyoto University",
+  "orgKey": "kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1926-chemistry-183",
+  "orgName": "Uppsala University",
+  "orgKey": "uppsala-university-uppsala",
+  "orgCity": "Uppsala",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1909-medicine-303",
+  "orgName": "Berne University",
+  "orgKey": "berne-university-bern",
+  "orgCity": "Bern",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "2005-physics-793",
+  "orgName": "Max Planck Institute of Quantum Optics",
+  "orgKey": "max-planck-institute-of-quantum-optics-garching",
+  "orgCity": "Garching",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "2005-physics-793",
+  "orgName": "Ludwig-Maximilians-Universität München",
+  "orgKey": "ludwig-maximilians-universitat-munchen-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1914-chemistry-175",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1979-economics-692",
+  "orgName": "University of Chicago",
+  "orgKey": "university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-chemistry-842",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-chemistry-842",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2005-economics-800",
+  "orgName": "University of Maryland, Department of Economics and School of Public Policy",
+  "orgKey": "university-of-maryland-department-of-economics-and-school-of-public-policy-college-park-md",
+  "orgCity": "College Park, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-medicine-886",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2013-medicine-886",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1933-medicine-325",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1954-medicine-357",
+  "orgName": "Research Division of Infectious Diseases, Children's Medical Center",
+  "orgKey": "research-division-of-infectious-diseases-children-s-medical-center-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2011-economics-872",
+  "orgName": "New York University",
+  "orgKey": "new-york-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1989-chemistry-274",
+  "orgName": "University of Colorado",
+  "orgKey": "university-of-colorado-boulder-co",
+  "orgCity": "Boulder, CO",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-medicine-736",
+  "orgName": "Imperial Cancer Research Fund",
+  "orgKey": "imperial-cancer-research-fund-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1975-economics-687",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-chemistry-921",
+  "orgName": "Francis Crick Institute",
+  "orgKey": "francis-crick-institute-hertfordshire",
+  "orgCity": "Hertfordshire",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2015-chemistry-921",
+  "orgName": "Clare Hall Laboratory",
+  "orgKey": "clare-hall-laboratory-hertfordshire",
+  "orgCity": "Hertfordshire",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "1981-medicine-424",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-physics-828",
+  "orgName": "Kyoto Sangyo University",
+  "orgKey": "kyoto-sangyo-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "2008-physics-828",
+  "orgName": "Yukawa Institute for Theoretical Physics (YITP), Kyoto University",
+  "orgKey": "yukawa-institute-for-theoretical-physics-yitp-kyoto-university-kyoto",
+  "orgCity": "Kyoto",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1989-economics-703",
+  "orgName": "University of Oslo",
+  "orgKey": "university-of-oslo-oslo",
+  "orgCity": "Oslo",
+  "orgCountryIso3": "NOR"
+ },
+ {
+  "awardKey": "1957-physics-69",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2015-medicine-918",
+  "orgName": "China Academy of Traditional Chinese Medicine",
+  "orgKey": "china-academy-of-traditional-chinese-medicine-beijing",
+  "orgCity": "Beijing",
+  "orgCountryIso3": "CHN"
+ },
+ {
+  "awardKey": "1970-medicine-395",
+  "orgName": "Karolinska Institutet",
+  "orgKey": "karolinska-institutet-stockholm",
+  "orgCity": "Stockholm",
+  "orgCountryIso3": "SWE"
+ },
+ {
+  "awardKey": "1980-physics-117",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-chemistry-841",
+  "orgName": "MRC Laboratory of Molecular Biology",
+  "orgKey": "mrc-laboratory-of-molecular-biology-cambridge",
+  "orgCity": "Cambridge",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2002-economics-760",
+  "orgName": "George Mason University",
+  "orgKey": "george-mason-university-fairfax-va",
+  "orgCity": "Fairfax, VA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2024-medicine-1035",
+  "orgName": "UMass Chan Medical School",
+  "orgKey": "umass-chan-medical-school-worcester-ma",
+  "orgCity": "Worcester, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1936-physics-42",
+  "orgName": "Innsbruck University",
+  "orgKey": "innsbruck-university-innsbruck",
+  "orgCity": "Innsbruck",
+  "orgCountryIso3": "AUT"
+ },
+ {
+  "awardKey": "1912-chemistry-172",
+  "orgName": "Nancy University",
+  "orgKey": "nancy-university-nancy",
+  "orgCity": "Nancy",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "1955-chemistry-218",
+  "orgName": "Cornell University",
+  "orgKey": "cornell-university-ithaca-ny",
+  "orgCity": "Ithaca, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2003-physics-767",
+  "orgName": "P.N. Lebedev Physical Institute",
+  "orgKey": "p-n-lebedev-physical-institute-moscow",
+  "orgCity": "Moscow",
+  "orgCountryIso3": "RUS"
+ },
+ {
+  "awardKey": "1975-chemistry-248",
+  "orgName": "Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology)",
+  "orgKey": "eidgenossische-technische-hochschule-swiss-federal-institute-of-technology-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1980-chemistry-255",
+  "orgName": "Harvard University, Biological Laboratories",
+  "orgKey": "harvard-university-biological-laboratories-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1956-physics-67",
+  "orgName": "Bell Telephone Laboratories",
+  "orgKey": "bell-telephone-laboratories-murray-hill-nj",
+  "orgCity": "Murray Hill, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1949-medicine-347",
+  "orgName": "University of Zurich",
+  "orgKey": "university-of-zurich-zurich",
+  "orgCity": "Zurich",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1998-chemistry-290",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-santa-barbara-ca",
+  "orgCity": "Santa Barbara, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1954-physics-62",
+  "orgName": "University of Heidelberg",
+  "orgKey": "university-of-heidelberg-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1954-physics-62",
+  "orgName": "Max-Planck-Institut für medizinische Forschung",
+  "orgKey": "max-planck-institut-fur-medizinische-forschung-heidelberg",
+  "orgCity": "Heidelberg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1920-chemistry-178",
+  "orgName": "Berlin University",
+  "orgKey": "berlin-university-berlin",
+  "orgCity": "Berlin",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1973-economics-683",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1946-chemistry-206",
+  "orgName": "Rockefeller Institute for Medical Research",
+  "orgKey": "rockefeller-institute-for-medical-research-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1978-medicine-414",
+  "orgName": "Biozentrum der Universität",
+  "orgKey": "biozentrum-der-universitat-basel",
+  "orgCity": "Basel",
+  "orgCountryIso3": "CHE"
+ },
+ {
+  "awardKey": "1956-medicine-361",
+  "orgName": "Mainz University",
+  "orgKey": "mainz-university-mainz",
+  "orgCity": "Mainz",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1932-physics-38",
+  "orgName": "Leipzig University",
+  "orgKey": "leipzig-university-leipzig",
+  "orgCity": "Leipzig",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1901-physics-1",
+  "orgName": "Munich University",
+  "orgKey": "munich-university-munich",
+  "orgCity": "Munich",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1909-chemistry-168",
+  "orgName": "Leipzig University",
+  "orgKey": "leipzig-university-leipzig",
+  "orgCity": "Leipzig",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1911-physics-16",
+  "orgName": "Würzburg University",
+  "orgKey": "wurzburg-university-wurzburg",
+  "orgCity": "Würzburg",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1960-chemistry-224",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-los-angeles-ca",
+  "orgCity": "Los Angeles, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2009-physics-839",
+  "orgName": "Bell Laboratories",
+  "orgKey": "bell-laboratories-murray-hill-nj",
+  "orgCity": "Murray Hill, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1924-medicine-315",
+  "orgName": "Leiden University",
+  "orgKey": "leiden-university-leiden",
+  "orgCity": "Leiden",
+  "orgCountryIso3": "NLD"
+ },
+ {
+  "awardKey": "1983-physics-123",
+  "orgName": "California Institute of Technology (Caltech)",
+  "orgKey": "california-institute-of-technology-caltech-pasadena-ca",
+  "orgCity": "Pasadena, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1956-physics-65",
+  "orgName": "Semiconductor Laboratory of Beckman Instruments, Inc.",
+  "orgKey": "semiconductor-laboratory-of-beckman-instruments-inc-mountain-view-ca",
+  "orgCity": "Mountain View, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1915-physics-20",
+  "orgName": "University College",
+  "orgKey": "university-college-london",
+  "orgCity": "London",
+  "orgCountryIso3": "GBR"
+ },
+ {
+  "awardKey": "2015-medicine-916",
+  "orgName": "Drew University",
+  "orgKey": "drew-university-madison-nj",
+  "orgCity": "Madison, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2018-economics-968",
+  "orgName": "Yale University",
+  "orgKey": "yale-university-new-haven-ct",
+  "orgCity": "New Haven, CT",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1997-physics-154",
+  "orgName": "National Institute of Standards and Technology",
+  "orgKey": "national-institute-of-standards-and-technology-gaithersburg-md",
+  "orgCity": "Gaithersburg, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2014-chemistry-911",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1949-chemistry-209",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1990-economics-706",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-medicine-970",
+  "orgName": "Harvard Medical School",
+  "orgKey": "harvard-medical-school-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-medicine-970",
+  "orgName": "Howard Hughes Medical Institute",
+  "orgKey": "howard-hughes-medical-institute-chevy-chase-md",
+  "orgCity": "Chevy Chase, MD",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-medicine-970",
+  "orgName": "Dana-Farber Cancer Institute",
+  "orgKey": "dana-farber-cancer-institute-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2019-medicine-970",
+  "orgName": "Brigham and Women's Hospital",
+  "orgKey": "brigham-and-women-s-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1972-chemistry-243",
+  "orgName": "Rockefeller University",
+  "orgKey": "rockefeller-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1976-chemistry-249",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1934-medicine-328",
+  "orgName": "Harvard University",
+  "orgKey": "harvard-university-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1934-medicine-328",
+  "orgName": "Peter Brent Brigham Hospital",
+  "orgKey": "peter-brent-brigham-hospital-boston-ma",
+  "orgCity": "Boston, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1996-economics-716",
+  "orgName": "Columbia University",
+  "orgKey": "columbia-university-new-york-ny",
+  "orgCity": "New York, NY",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1955-physics-63",
+  "orgName": "Stanford University",
+  "orgKey": "stanford-university-stanford-ca",
+  "orgCity": "Stanford, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2001-physics-739",
+  "orgName": "Massachusetts Institute of Technology (MIT)",
+  "orgKey": "massachusetts-institute-of-technology-mit-cambridge-ma",
+  "orgCity": "Cambridge, MA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "1989-physics-137",
+  "orgName": "University of Bonn",
+  "orgKey": "university-of-bonn-bonn",
+  "orgCity": "Bonn",
+  "orgCountryIso3": "DEU"
+ },
+ {
+  "awardKey": "1945-physics-50",
+  "orgName": "Princeton University",
+  "orgKey": "princeton-university-princeton-nj",
+  "orgCity": "Princeton, NJ",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2008-physics-826",
+  "orgName": "Enrico Fermi Institute, University of Chicago",
+  "orgKey": "enrico-fermi-institute-university-of-chicago-chicago-il",
+  "orgCity": "Chicago, IL",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2016-medicine-927",
+  "orgName": "Tokyo Institute of Technology",
+  "orgKey": "tokyo-institute-of-technology-tokyo",
+  "orgCity": "Tokyo",
+  "orgCountryIso3": "JPN"
+ },
+ {
+  "awardKey": "1986-chemistry-265",
+  "orgName": "University of California",
+  "orgKey": "university-of-california-berkeley-ca",
+  "orgCity": "Berkeley, CA",
+  "orgCountryIso3": "USA"
+ },
+ {
+  "awardKey": "2005-chemistry-794",
+  "orgName": "Institut Français du Pétrole",
+  "orgKey": "institut-francais-du-petrole-rueil-malmaison",
+  "orgCity": "Rueil-Malmaison",
+  "orgCountryIso3": "FRA"
+ },
+ {
+  "awardKey": "2000-physics-726",
+  "orgName": "A.F. Ioffe Physico-Technical Institute",
+  "orgKey": "a-f-ioffe-physico-technical-institute-st-petersburg",
+  "orgCity": "St. Petersburg",
+  "orgCountryIso3": "RUS"
+ }
+]

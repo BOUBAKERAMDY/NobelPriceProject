@@ -1,4 +1,3 @@
-"""Étape 1 — Télécharge les données brutes (Nobel JSON + Banque mondiale XML) dans data/raw/."""
 from __future__ import annotations
 import json
 import re
@@ -13,16 +12,16 @@ RAW = ROOT / "data" / "raw"
 NOBEL_BASE = "https://api.nobelprize.org/2.1"
 NOBEL_ENDPOINTS = {
     "laureates.json": "laureates",
-    "nobelPrizes.json": "nobelPrizes",  # optionnel
+    "nobelPrizes.json": "nobelPrizes",
 }
 PAGE_SIZE = 1000
 
 WB_BASE = "https://api.worldbank.org/v2/country/all/indicator/{code}?date=1960:2023&per_page=20000"
 WB_INDICATORS = {
-    "population.xml": "SP.POP.TOTL",       # Q1
-    "rd.xml": "GB.XPD.RSDV.GD.ZS",         # Q10
-    "lifeexp.xml": "SP.DYN.LE00.IN",       # Q19
-    "gdp.xml": "NY.GDP.PCAP.CD",           # bonus
+    "population.xml": "SP.POP.TOTL",
+    "rd.xml": "GB.XPD.RSDV.GD.ZS",
+    "lifeexp.xml": "SP.DYN.LE00.IN",
+    "gdp.xml": "NY.GDP.PCAP.CD",
 }
 WB_COUNTRIES_URL = "https://api.worldbank.org/v2/country?per_page=400"
 
@@ -36,7 +35,6 @@ def fetch(url: str, params: dict | None = None) -> requests.Response:
 
 
 def download_nobel() -> None:
-    """Pagine avec offset tant que meta.count n'est pas atteint, fusionne en un seul fichier."""
     for filename, endpoint in NOBEL_ENDPOINTS.items():
         items, offset = [], 0
         while True:
@@ -53,7 +51,6 @@ def download_nobel() -> None:
 
 
 def check_wb_xml(content: bytes, name: str) -> None:
-    """Vérifie que la réponse est bien une page unique de données (pas un message d'erreur)."""
     head = content[:600].decode("utf-8", "replace")
     if "<wb:error" in head or "<wb:message" in head:
         raise RuntimeError(f"{name}: l'API a renvoyé une erreur :\n{head}")

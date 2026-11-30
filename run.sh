@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Relance toute la chaîne depuis zéro (étape 10).
 set -euo pipefail
 cd "$(dirname "$0")"
 export PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH"

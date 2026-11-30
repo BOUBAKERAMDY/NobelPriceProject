@@ -1,0 +1,87 @@
+nobelName,iso3,wbName,method,wikidata
+Algeria,DZA,Algeria,exact,Q262
+Argentina,ARG,Argentina,exact,Q414
+Australia,AUS,Australia,exact,Q408
+Austria,AUT,Austria,exact,Q40
+Azerbaijan,AZE,Azerbaijan,exact,Q227
+Bangladesh,BGD,Bangladesh,exact,Q902
+Belarus,BLR,Belarus,exact,Q184
+Belgium,BEL,Belgium,exact,Q31
+Bosnia and Herzegovina,BIH,Bosnia and Herzegovina,exact,Q225
+Brazil,BRA,Brazil,exact,Q155
+Bulgaria,BGR,Bulgaria,exact,Q219
+Canada,CAN,Canada,exact,Q16
+Chile,CHL,Chile,exact,Q298
+China,CHN,China,exact,Q148
+Colombia,COL,Colombia,exact,Q739
+Costa Rica,CRI,Costa Rica,exact,Q800
+Croatia,HRV,Croatia,exact,Q224
+Cyprus,CYP,Cyprus,exact,Q229
+Czech Republic,CZE,Czechia,override,Q213
+Democratic Republic of the Congo,COD,"Congo, Dem. Rep.",override,Q974
+Denmark,DNK,Denmark,exact,Q35
+East Timor,TLS,Timor-Leste,override,Q574
+Egypt,EGY,"Egypt, Arab Rep.",override,Q79
+Ethiopia,ETH,Ethiopia,exact,Q115
+Faroe Islands (Denmark),FRO,Faroe Islands,override,Q4628
+Finland,FIN,Finland,exact,Q33
+France,FRA,France,exact,Q142
+Germany,DEU,Germany,exact,Q183
+Ghana,GHA,Ghana,exact,Q117
+Greece,GRC,Greece,exact,Q41
+"Guadeloupe, France",FRA,France,override,Q17012
+Guatemala,GTM,Guatemala,exact,Q774
+Hungary,HUN,Hungary,exact,Q28
+Iceland,ISL,Iceland,exact,Q189
+India,IND,India,exact,Q668
+Indonesia,IDN,Indonesia,exact,Q252
+Iran,IRN,"Iran, Islamic Rep.",override,Q794
+Iraq,IRQ,Iraq,exact,Q796
+Ireland,IRL,Ireland,exact,Q27
+Israel,ISR,Israel,exact,Q801
+Italy,ITA,Italy,exact,Q38
+Japan,JPN,Japan,exact,Q17
+Jordan,JOR,Jordan,exact,Q810
+Kenya,KEN,Kenya,exact,Q114
+Latvia,LVA,Latvia,exact,Q211
+Lebanon,LBN,Lebanon,exact,Q822
+Liberia,LBR,Liberia,exact,Q1014
+Lithuania,LTU,Lithuania,exact,Q37
+Luxembourg,LUX,Luxembourg,exact,Q32
+Madagascar,MDG,Madagascar,exact,Q1019
+Mexico,MEX,Mexico,exact,Q96
+Morocco,MAR,Morocco,exact,Q1028
+Myanmar,MMR,Myanmar,exact,Q836
+New Zealand,NZL,New Zealand,exact,Q664
+Nigeria,NGA,Nigeria,exact,Q1033
+North Macedonia,MKD,North Macedonia,exact,Q221
+Northern Ireland,GBR,United Kingdom,override,Q26
+Norway,NOR,Norway,exact,Q20
+Pakistan,PAK,Pakistan,exact,Q843
+Peru,PER,Peru,exact,Q419
+Philippines,PHL,Philippines,exact,Q928
+Poland,POL,Poland,exact,Q36
+Portugal,PRT,Portugal,exact,Q45
+Romania,ROU,Romania,exact,Q218
+Russia,RUS,Russian Federation,override,Q159
+Saint Lucia,LCA,St. Lucia,override,Q760
+Scotland,GBR,United Kingdom,override,Q145
+Slovakia,SVK,Slovak Republic,override,Q214
+Slovenia,SVN,Slovenia,exact,Q215
+South Africa,ZAF,South Africa,exact,Q258
+South Korea,KOR,"Korea, Rep.",override,Q884
+Spain,ESP,Spain,exact,Q29
+Sweden,SWE,Sweden,exact,Q34
+Switzerland,CHE,Switzerland,exact,Q39
+Taiwan,,,unmatched,Q865
+Trinidad and Tobago,TTO,Trinidad and Tobago,exact,Q754
+Tunisia,TUN,Tunisia,exact,Q948
+Turkey,TUR,Turkiye,override,Q43
+USA,USA,United States,override,Q30
+Ukraine,UKR,Ukraine,exact,Q212
+United Kingdom,GBR,United Kingdom,exact,Q145
+Venezuela,VEN,"Venezuela, RB",override,Q717
+Vietnam,VNM,Viet Nam,override,Q881
+Yemen,YEM,"Yemen, Rep.",override,Q805
+Zimbabwe,ZWE,Zimbabwe,exact,Q954
+the Netherlands,NLD,Netherlands,override,Q55

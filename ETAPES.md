@@ -87,20 +87,20 @@ Télécharger **uniquement les indicateurs nécessaires au trio de questions** :
 ## Étape 2 — Explorer les données (avant d'écrire une ligne de mapping)
 
 ### 2.1 Nobel
-- [ ] Ouvrir le lauréat 555 (Mandela) et **un lauréat scientifique** (ex. Marie Curie, id 6) pour voir `affiliations`.
-- [ ] Repérer les chemins exacts :
+- [x] Ouvrir le lauréat 555 (Mandela) et **un lauréat scientifique** (ex. Marie Curie, id 6) pour voir `affiliations`.
+- [x] Repérer les chemins exacts :
   - `id`, `knownName.en`, `gender`, `birth.date`, `death.date`
   - `birth.place.countryNow.en`, `birth.place.countryNow.sameAs`
   - `wikidata.id`
   - `nobelPrizes[].awardYear`, `.category.en`, `.portion`, `.motivation.en`
   - `nobelPrizes[].affiliations[].name.en`, `.countryNow.en`
-- [ ] Compter : nb de lauréats, nb d'organisations (pas de `birth` → `orgName` au lieu de `knownName`), nb sans pays de naissance, nb de prix sans affiliation.
-- [ ] Lister toutes les valeurs distinctes de `category.en` (attendu : Physics, Chemistry, Physiology or Medicine, Literature, Peace, Economic Sciences).
-- [ ] Lister toutes les valeurs distinctes de `countryNow.en` (naissance + affiliations) → on en aura besoin pour la table ISO3.
-- [ ] Vérifier le format des dates (certaines sont du type `1918-00-00` → mois/jour inconnus !).
+- [x] Compter : nb de lauréats, nb d'organisations (pas de `birth` → `orgName` au lieu de `knownName`), nb sans pays de naissance, nb de prix sans affiliation.
+- [x] Lister toutes les valeurs distinctes de `category.en` (attendu : Physics, Chemistry, Physiology or Medicine, Literature, Peace, Economic Sciences).
+- [x] Lister toutes les valeurs distinctes de `countryNow.en` (naissance + affiliations) → on en aura besoin pour la table ISO3.
+- [x] Vérifier le format des dates (certaines sont du type `1918-00-00` → mois/jour inconnus !).
 
 ### 2.2 Banque mondiale
-- [ ] Ouvrir `population.xml`, repérer la structure d'une observation :
+- [x] Ouvrir `population.xml`, repérer la structure d'une observation :
   ```xml
   <wb:data>
     <wb:indicator id="SP.POP.TOTL">Population, total</wb:indicator>
@@ -111,70 +111,70 @@ Télécharger **uniquement les indicateurs nécessaires au trio de questions** :
     ...
   </wb:data>
   ```
-- [ ] Repérer le **namespace `wb:`** (URI exacte dans la racine du XML).
-- [ ] Repérer les `<wb:value/>` vides.
-- [ ] Repérer les agrégats (World, Euro area, High income…) : dans `countries.xml` ils ont `<wb:region id="NA">Aggregates</wb:region>`.
-- [ ] Vérifier la première année réelle de données R&D (le doc dit ~1996).
+- [x] Repérer le **namespace `wb:`** (URI exacte dans la racine du XML).
+- [x] Repérer les `<wb:value/>` vides.
+- [x] Repérer les agrégats (World, Euro area, High income…) : dans `countries.xml` ils ont `<wb:region id="NA">Aggregates</wb:region>`.
+- [x] Vérifier la première année réelle de données R&D (le doc dit ~1996).
 
 ### 2.3 Décisions à noter
-- [ ] Noter tous les problèmes trouvés dans `notes.md` → ce sera la section « Prétraitement » du rapport.
+- [x] Noter tous les problèmes trouvés dans `notes.md` → ce sera la section « Prétraitement » du rapport.
 
 ---
 
 ## Étape 3 — Prétraitement (`scripts/preprocess.py`)
 
 ### 3.1 Table de correspondance pays → ISO3
-- [ ] Construire un dict `nom → ISO3` depuis `countries.xml` (en excluant les agrégats).
-- [ ] Ajouter un dict `OVERRIDES` pour les noms qui ne matchent pas (exemples probables : `USA`, `the Netherlands`, `Russia`, `Czech Republic`, `South Korea`, `Iran`, `Egypt`, `Slovakia`, `Venezuela`, `Faroe Islands`…). Méthode :
+- [x] Construire un dict `nom → ISO3` depuis `countries.xml` (en excluant les agrégats).
+- [x] Ajouter un dict `OVERRIDES` pour les noms qui ne matchent pas (exemples probables : `USA`, `the Netherlands`, `Russia`, `Czech Republic`, `South Korea`, `Iran`, `Egypt`, `Slovakia`, `Venezuela`, `Faroe Islands`…). Méthode :
   1. faire tourner le matching,
   2. afficher la liste des noms **non trouvés**,
   3. les ajouter un par un dans `OVERRIDES`,
   4. recommencer jusqu'à 0 non trouvé (ou justifier les restants).
-- [ ] *Alternative / vérification* : utiliser `countryNow.sameAs` (Wikidata) + propriété **P298** (code ISO alpha-3).
-- [ ] Sauvegarder la table finale dans `data/clean/country_iso3.csv` (à mettre dans le zip, c'est une preuve du travail).
+- [ ] *Alternative / vérification* (non nécessaire) : utiliser `countryNow.sameAs` (Wikidata) + propriété **P298** (code ISO alpha-3).
+- [x] Sauvegarder la table finale dans `data/clean/country_iso3.csv` (à mettre dans le zip, c'est une preuve du travail).
 
 ### 3.2 Aplatir et nettoyer les lauréats
-- [ ] Garder **uniquement les personnes** (ignorer les organisations ; justifier dans le rapport).
-- [ ] Produire `data/clean/laureates.json` — une entrée par lauréat :
+- [x] Garder **uniquement les personnes** (ignorer les organisations ; justifier dans le rapport).
+- [x] Produire `data/clean/laureates.json` — une entrée par lauréat :
   `id, name, gender, birthDate, deathDate, birthCountryIso3, birthCountryWikidata, wikidataId`
-- [ ] Produire `data/clean/awards.json` — **une entrée par prix** (aplatissement du `nobelPrizes[]`) :
+- [x] Produire `data/clean/awards.json` — **une entrée par prix** (aplatissement du `nobelPrizes[]`) :
   `laureateId, year, category (normalisée), portion (décimal), motivation, awardKey`
-- [ ] Produire `data/clean/affiliations.json` — une entrée par (prix, affiliation) :
+- [x] Produire `data/clean/affiliations.json` — une entrée par (prix, affiliation) :
   `awardKey, orgName, orgKey (slug), orgCountryIso3`
-- [ ] Normaliser les catégories en slug : `physics`, `chemistry`, `medicine`, `literature`, `peace`, `economics`.
-- [ ] Convertir `portion` : `"1/2"` → `0.5`, `"1/3"` → `0.333…`, `"1"` → `1.0`.
-- [ ] Nettoyer les dates : `1918-00-00` → garder seulement l'année ou mettre `null` (décider et justifier).
-- [ ] Créer une clé d'organisation propre (slug sans espaces/accents) : `ex:org/{orgKey}`.
-- [ ] Supprimer / ne pas écrire les champs vides (RML ne doit pas générer de triplet vide).
+- [x] Normaliser les catégories en slug : `physics`, `chemistry`, `medicine`, `literature`, `peace`, `economics`.
+- [x] Convertir `portion` : `"1/2"` → `0.5`, `"1/3"` → `0.333…`, `"1"` → `1.0`.
+- [x] Nettoyer les dates : `1918-00-00` → garder seulement l'année ou mettre `null` (décider et justifier).
+- [x] Créer une clé d'organisation propre (slug sans espaces/accents) : `ex:org/{orgKey}`.
+- [x] Supprimer / ne pas écrire les champs vides (RML ne doit pas générer de triplet vide).
 
 > 💡 Garder le format **JSON** en sortie (pas CSV) : le rapport montrera ainsi une source JSON (JSONPath) et une source XML (XPath).
 
 ### 3.3 Nettoyer la Banque mondiale
-- [ ] Pour chaque XML d'indicateur :
-  - [ ] supprimer les observations des **agrégats** (ISO3 absent de la liste des vrais pays),
-  - [ ] supprimer les observations à **valeur vide**,
-  - [ ] supprimer les observations sans `countryiso3code`.
-- [ ] **Tester tôt le namespace** : faire un mini-mapping XPath sur le XML brut. Si RMLMapper ne trouve rien → retirer le namespace `wb:` pendant le prétraitement.
-- [ ] Écrire `data/clean/population.xml`, `rd.xml`, `lifeexp.xml` (même structure, sans namespace si nécessaire).
+- [x] Pour chaque XML d'indicateur :
+  - [x] supprimer les observations des **agrégats** (ISO3 absent de la liste des vrais pays),
+  - [x] supprimer les observations à **valeur vide**,
+  - [x] supprimer les observations sans `countryiso3code`.
+- [x] **Tester tôt le namespace** : faire un mini-mapping XPath sur le XML brut. Si RMLMapper ne trouve rien → retirer le namespace `wb:` pendant le prétraitement.
+- [x] Écrire `data/clean/population.xml`, `rd.xml`, `lifeexp.xml` (même structure, sans namespace si nécessaire).
   - *Option* : fusionner tous les indicateurs en un seul `wb_clean.xml` → un seul triples map.
 
 ### 3.4 Contrôles et statistiques (pour le rapport)
-- [ ] Afficher : nb de lauréats gardés / retirés, nb de pays non matchés, nb d'observations supprimées (agrégats, vides).
-- [ ] Vérifier qu'au moins 95 % des lauréats ont un ISO3 de naissance.
-- [ ] Vérifier que les ISO3 côté Nobel existent bien côté Banque mondiale (sinon la jointure échouera).
+- [x] Afficher : nb de lauréats gardés / retirés, nb de pays non matchés, nb d'observations supprimées (agrégats, vides).
+- [x] Vérifier qu'au moins 95 % des lauréats ont un ISO3 de naissance.
+- [x] Vérifier que les ISO3 côté Nobel existent bien côté Banque mondiale (sinon la jointure échouera).
 
 ---
 
 ## Étape 4 — Modélisation RDF (sur papier d'abord)
 
 ### 4.1 Vocabulaires (préfixes)
-- [ ] `ex:` = `http://example.org/nobel/`
-- [ ] `schema:` = `https://schema.org/` (Person, Organization, Country, name, birthDate, deathDate, gender, affiliation, location)
-- [ ] `qb:` = `http://purl.org/linked-data/cube#` (Observation)
-- [ ] `sdmx-dimension:` (refArea, refPeriod), `sdmx-measure:` (obsValue)
-- [ ] `owl:sameAs` → Wikidata (`http://www.wikidata.org/entity/Q…`)
-- [ ] `xsd:` pour les types
-- [ ] Chercher sur LOV si un vocabulaire existe pour « prix/award » (ex. `schema:award` est une propriété texte → justifier pourquoi on crée `ex:NobelAward`).
+- [x] `ex:` = `http://example.org/nobel/`
+- [x] `schema:` = `https://schema.org/` (Person, Organization, Country, name, birthDate, deathDate, gender, affiliation, location)
+- [x] `qb:` = `http://purl.org/linked-data/cube#` (Observation)
+- [x] `sdmx-dimension:` (refArea, refPeriod), `sdmx-measure:` (obsValue)
+- [x] `owl:sameAs` → Wikidata (`http://www.wikidata.org/entity/Q…`)
+- [x] `xsd:` pour les types
+- [x] Chercher sur LOV si un vocabulaire existe pour « prix/award » (ex. `schema:award` est une propriété texte → justifier pourquoi on crée `ex:NobelAward`).
 
 ### 4.2 Stratégie d'IRI
 | Ressource | IRI | Source |
@@ -188,52 +188,52 @@ Télécharger **uniquement les indicateurs nécessaires au trio de questions** :
 | Observation | `ex:obs/{iso3}/{code}/{year}` | Banque mondiale |
 
 ### 4.3 Écrire l'exemple RDF cible à la main
-- [ ] Écrire `rapport/exemple_cible.ttl` pour Mandela (555) **et** Marie Curie (6) (2 prix, affiliations, pays différents) + 1 observation.
-- [ ] Le valider syntaxiquement (le charger dans Corese).
+- [x] Écrire `rapport/exemple_cible.ttl` pour Mandela (555) **et** Marie Curie (6) (2 prix, affiliations, pays différents) + 1 observation.
+- [x] Le valider syntaxiquement (le charger dans Corese).
 
 ### 4.4 Décisions à justifier dans le rapport
-- [ ] Prix = nœud séparé (un lauréat peut en avoir plusieurs, chacun avec année/discipline/affiliation).
-- [ ] Observations en RDF Data Cube (standard W3C pour les statistiques).
-- [ ] **Années** : stocker l'année en `xsd:integer` (ou en double : `xsd:gYear` + `xsd:integer`). Les comparaisons `>=` sur `xsd:gYear` ne marchent pas dans tous les moteurs SPARQL → **le tester dans Corese**.
-- [ ] Même type pour l'année des prix **et** des observations, sinon la jointure « même année » échoue.
-- [ ] Valeurs en `xsd:decimal` (ou `xsd:double`).
+- [x] Prix = nœud séparé (un lauréat peut en avoir plusieurs, chacun avec année/discipline/affiliation).
+- [x] Observations en RDF Data Cube (standard W3C pour les statistiques).
+- [x] **Années** : stocker l'année en `xsd:integer` (ou en double : `xsd:gYear` + `xsd:integer`). Les comparaisons `>=` sur `xsd:gYear` ne marchent pas dans tous les moteurs SPARQL → **le tester dans Corese**.
+- [x] Même type pour l'année des prix **et** des observations, sinon la jointure « même année » échoue.
+- [x] Valeurs en `xsd:decimal` (ou `xsd:double`).
 
 ---
 
 ## Étape 5 — Écrire les mappings RML
 
 ### 5.1 `mappings/nobel-mapping.ttl` (JSONPath)
-- [ ] Déclarer les préfixes (`rr:`, `rml:`, `ql:`, + vocabulaires).
-- [ ] **TriplesMap Laureate** :
+- [x] Déclarer les préfixes (`rr:`, `rml:`, `ql:`, + vocabulaires).
+- [x] **TriplesMap Laureate** :
   - `rml:source "data/clean/laureates.json"`, `rml:referenceFormulation ql:JSONPath`, `rml:iterator "$[*]"`
   - sujet `ex:laureate/{id}`, classe `schema:Person`
   - `schema:name`, `schema:gender`, `schema:birthDate` (xsd:date), `schema:deathDate`
   - `ex:birthCountry` → `ex:country/{birthCountryIso3}`
   - `owl:sameAs` → `http://www.wikidata.org/entity/{wikidataId}`
-- [ ] **TriplesMap Award** (source `awards.json`) :
+- [x] **TriplesMap Award** (source `awards.json`) :
   - sujet `ex:award/{awardKey}`, classe `ex:NobelAward`
   - `ex:year` (typé), `ex:category` → `ex:category/{category}`, `ex:portion` (xsd:decimal), `ex:motivation`
   - lien inverse : sujet `ex:laureate/{laureateId}` → `ex:received` → `ex:award/{awardKey}` (soit dans un triples map séparé, soit via un template sur le sujet du lauréat)
-- [ ] **TriplesMap Affiliation** (source `affiliations.json`) :
+- [x] **TriplesMap Affiliation** (source `affiliations.json`) :
   - `ex:award/{awardKey}` `schema:affiliation` `ex:org/{orgKey}`
   - `ex:org/{orgKey}` a `schema:Organization` ; `schema:name` ; `schema:location` → `ex:country/{orgCountryIso3}`
-- [ ] **TriplesMap Country (côté Nobel)** : `ex:country/{iso3}` a `schema:Country` ; `owl:sameAs` Wikidata ; `schema:name`.
+- [x] **TriplesMap Country (côté Nobel)** : `ex:country/{iso3}` a `schema:Country` ; `owl:sameAs` Wikidata ; `schema:name`.
 
 ### 5.2 `mappings/wb-mapping.ttl` (XPath)
-- [ ] `rml:referenceFormulation ql:XPath`, `rml:iterator "/data/data"` (adapter selon la structure nettoyée).
-- [ ] sujet `ex:obs/{countryiso3code}/{indicator/@id}/{date}`, classe `qb:Observation`
-- [ ] `sdmx-dimension:refArea` → `ex:country/{countryiso3code}`
-- [ ] `sdmx-dimension:refPeriod` → `{date}` (même type que les années des prix)
-- [ ] `ex:indicator` → `ex:indicator/{indicator/@id}`
-- [ ] `sdmx-measure:obsValue` → `{value}` en `xsd:decimal`
-- [ ] **TriplesMap Indicator** : `ex:indicator/{code}` `rdfs:label` "Population, total".
-- [ ] **TriplesMap Country (côté WB)** : `ex:country/{countryiso3code}` a `schema:Country` ; `schema:name`.
+- [x] `rml:referenceFormulation ql:XPath`, `rml:iterator "/data/data"` (adapter selon la structure nettoyée).
+- [x] sujet `ex:obs/{countryiso3code}/{indicator/@id}/{date}`, classe `qb:Observation`
+- [x] `sdmx-dimension:refArea` → `ex:country/{countryiso3code}`
+- [x] `sdmx-dimension:refPeriod` → `{date}` (même type que les années des prix)
+- [x] `ex:indicator` → `ex:indicator/{indicator/@id}`
+- [x] `sdmx-measure:obsValue` → `{value}` en `xsd:decimal`
+- [x] **TriplesMap Indicator** : `ex:indicator/{code}` `rdfs:label` "Population, total".
+- [x] **TriplesMap Country (côté WB)** : `ex:country/{countryiso3code}` a `schema:Country` ; `schema:name`.
 
 ### 5.3 Tester petit avant de tester gros
-- [ ] Créer `data/sample/` avec 3 lauréats et 10 observations.
-- [ ] Faire tourner les mappings sur l'échantillon, vérifier chaque triplet à la main.
-- [ ] Comparer avec `exemple_cible.ttl` de l'étape 4.3.
-- [ ] Seulement ensuite → passer sur les données complètes.
+- [x] Créer `data/sample/` avec 3 lauréats et 10 observations.
+- [x] Faire tourner les mappings sur l'échantillon, vérifier chaque triplet à la main.
+- [x] Comparer avec `exemple_cible.ttl` de l'étape 4.3.
+- [x] Seulement ensuite → passer sur les données complètes.
 
 ---
 

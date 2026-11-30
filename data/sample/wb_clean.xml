@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data><obs>
+    <indicator id="SP.POP.TOTL">Population, total</indicator>
+    <countryiso3code>FRA</countryiso3code>
+    <country>France</country>
+    <date>2020</date>
+    <value>67601110</value>
+  </obs>
+  <obs>
+    <indicator id="SP.POP.TOTL">Population, total</indicator>
+    <countryiso3code>POL</countryiso3code>
+    <country>Poland</country>
+    <date>1960</date>
+    <value>29637450</value>
+  </obs>
+  <obs>
+    <indicator id="SP.POP.TOTL">Population, total</indicator>
+    <countryiso3code>ZAF</countryiso3code>
+    <country>South Africa</country>
+    <date>1993</date>
+    <value>43297156</value>
+  </obs>
+  <obs>
+    <indicator id="GB.XPD.RSDV.GD.ZS">Research and development expenditure (% of GDP)</indicator>
+    <countryiso3code>FRA</countryiso3code>
+    <country>France</country>
+    <date>2020</date>
+    <value>2.2742</value>
+  </obs>
+  <obs>
+    <indicator id="GB.XPD.RSDV.GD.ZS">Research and development expenditure (% of GDP)</indicator>
+    <countryiso3code>ZAF</countryiso3code>
+    <country>South Africa</country>
+    <date>2016</date>
+    <value>0.74992</value>
+  </obs>
+  <obs>
+    <indicator id="SP.DYN.LE00.IN">Life expectancy at birth, total (years)</indicator>
+    <countryiso3code>FRA</countryiso3code>
+    <country>France</country>
+    <date>2020</date>
+    <value>82.1756097560976</value>
+  </obs>
+  <obs>
+    <indicator id="SP.DYN.LE00.IN">Life expectancy at birth, total (years)</indicator>
+    <countryiso3code>POL</countryiso3code>
+    <country>Poland</country>
+    <date>1960</date>
+    <value>67.6804878048781</value>
+  </obs>
+  <obs>
+    <indicator id="SP.DYN.LE00.IN">Life expectancy at birth, total (years)</indicator>
+    <countryiso3code>ZAF</countryiso3code>
+    <country>South Africa</country>
+    <date>1993</date>
+    <value>62.618</value>
+  </obs>
+  <obs>
+    <indicator id="NY.GDP.PCAP.CD">GDP per capita (current US$)</indicator>
+    <countryiso3code>FRA</countryiso3code>
+    <country>France</country>
+    <date>2020</date>
+    <value>39169.8606000707</value>
+  </obs>
+  <obs>
+    <indicator id="NY.GDP.PCAP.CD">GDP per capita (current US$)</indicator>
+    <countryiso3code>POL</countryiso3code>
+    <country>Poland</country>
+    <date>2000</date>
+    <value>4520.64100449111</value>
+  </obs>
+  </data>

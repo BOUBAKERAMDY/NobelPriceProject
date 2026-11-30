@@ -1,0 +1,412 @@
+[
+ {
+  "iso3": "ARG",
+  "name": "Argentina",
+  "wikidataId": "Q414"
+ },
+ {
+  "iso3": "AUS",
+  "name": "Australia",
+  "wikidataId": "Q408"
+ },
+ {
+  "iso3": "AUT",
+  "name": "Austria",
+  "wikidataId": "Q40"
+ },
+ {
+  "iso3": "AZE",
+  "name": "Azerbaijan",
+  "wikidataId": "Q227"
+ },
+ {
+  "iso3": "BEL",
+  "name": "Belgium",
+  "wikidataId": "Q31"
+ },
+ {
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "wikidataId": "Q902"
+ },
+ {
+  "iso3": "BGR",
+  "name": "Bulgaria",
+  "wikidataId": "Q219"
+ },
+ {
+  "iso3": "BIH",
+  "name": "Bosnia and Herzegovina",
+  "wikidataId": "Q225"
+ },
+ {
+  "iso3": "BLR",
+  "name": "Belarus",
+  "wikidataId": "Q184"
+ },
+ {
+  "iso3": "BRA",
+  "name": "Brazil",
+  "wikidataId": "Q155"
+ },
+ {
+  "iso3": "CAN",
+  "name": "Canada",
+  "wikidataId": "Q16"
+ },
+ {
+  "iso3": "CHE",
+  "name": "Switzerland",
+  "wikidataId": "Q39"
+ },
+ {
+  "iso3": "CHL",
+  "name": "Chile",
+  "wikidataId": "Q298"
+ },
+ {
+  "iso3": "CHN",
+  "name": "China",
+  "wikidataId": "Q148"
+ },
+ {
+  "iso3": "COD",
+  "name": "Congo, Dem. Rep.",
+  "wikidataId": "Q974"
+ },
+ {
+  "iso3": "COL",
+  "name": "Colombia",
+  "wikidataId": "Q739"
+ },
+ {
+  "iso3": "CRI",
+  "name": "Costa Rica",
+  "wikidataId": "Q800"
+ },
+ {
+  "iso3": "CYP",
+  "name": "Cyprus",
+  "wikidataId": "Q229"
+ },
+ {
+  "iso3": "CZE",
+  "name": "Czechia",
+  "wikidataId": "Q213"
+ },
+ {
+  "iso3": "DEU",
+  "name": "Germany",
+  "wikidataId": "Q183"
+ },
+ {
+  "iso3": "DNK",
+  "name": "Denmark",
+  "wikidataId": "Q35"
+ },
+ {
+  "iso3": "DZA",
+  "name": "Algeria",
+  "wikidataId": "Q262"
+ },
+ {
+  "iso3": "EGY",
+  "name": "Egypt, Arab Rep.",
+  "wikidataId": "Q79"
+ },
+ {
+  "iso3": "ESP",
+  "name": "Spain",
+  "wikidataId": "Q29"
+ },
+ {
+  "iso3": "ETH",
+  "name": "Ethiopia",
+  "wikidataId": "Q115"
+ },
+ {
+  "iso3": "FIN",
+  "name": "Finland",
+  "wikidataId": "Q33"
+ },
+ {
+  "iso3": "FRA",
+  "name": "France",
+  "wikidataId": "Q142"
+ },
+ {
+  "iso3": "FRO",
+  "name": "Faroe Islands",
+  "wikidataId": "Q4628"
+ },
+ {
+  "iso3": "GBR",
+  "name": "United Kingdom",
+  "wikidataId": "Q145"
+ },
+ {
+  "iso3": "GHA",
+  "name": "Ghana",
+  "wikidataId": "Q117"
+ },
+ {
+  "iso3": "GRC",
+  "name": "Greece",
+  "wikidataId": "Q41"
+ },
+ {
+  "iso3": "GTM",
+  "name": "Guatemala",
+  "wikidataId": "Q774"
+ },
+ {
+  "iso3": "HRV",
+  "name": "Croatia",
+  "wikidataId": "Q224"
+ },
+ {
+  "iso3": "HUN",
+  "name": "Hungary",
+  "wikidataId": "Q28"
+ },
+ {
+  "iso3": "IDN",
+  "name": "Indonesia",
+  "wikidataId": "Q252"
+ },
+ {
+  "iso3": "IND",
+  "name": "India",
+  "wikidataId": "Q668"
+ },
+ {
+  "iso3": "IRL",
+  "name": "Ireland",
+  "wikidataId": "Q27"
+ },
+ {
+  "iso3": "IRN",
+  "name": "Iran, Islamic Rep.",
+  "wikidataId": "Q794"
+ },
+ {
+  "iso3": "IRQ",
+  "name": "Iraq",
+  "wikidataId": "Q796"
+ },
+ {
+  "iso3": "ISL",
+  "name": "Iceland",
+  "wikidataId": "Q189"
+ },
+ {
+  "iso3": "ISR",
+  "name": "Israel",
+  "wikidataId": "Q801"
+ },
+ {
+  "iso3": "ITA",
+  "name": "Italy",
+  "wikidataId": "Q38"
+ },
+ {
+  "iso3": "JOR",
+  "name": "Jordan",
+  "wikidataId": "Q810"
+ },
+ {
+  "iso3": "JPN",
+  "name": "Japan",
+  "wikidataId": "Q17"
+ },
+ {
+  "iso3": "KEN",
+  "name": "Kenya",
+  "wikidataId": "Q114"
+ },
+ {
+  "iso3": "KOR",
+  "name": "Korea, Rep.",
+  "wikidataId": "Q884"
+ },
+ {
+  "iso3": "LBN",
+  "name": "Lebanon",
+  "wikidataId": "Q822"
+ },
+ {
+  "iso3": "LBR",
+  "name": "Liberia",
+  "wikidataId": "Q1014"
+ },
+ {
+  "iso3": "LCA",
+  "name": "St. Lucia",
+  "wikidataId": "Q760"
+ },
+ {
+  "iso3": "LTU",
+  "name": "Lithuania",
+  "wikidataId": "Q37"
+ },
+ {
+  "iso3": "LUX",
+  "name": "Luxembourg",
+  "wikidataId": "Q32"
+ },
+ {
+  "iso3": "LVA",
+  "name": "Latvia",
+  "wikidataId": "Q211"
+ },
+ {
+  "iso3": "MAR",
+  "name": "Morocco",
+  "wikidataId": "Q1028"
+ },
+ {
+  "iso3": "MDG",
+  "name": "Madagascar",
+  "wikidataId": "Q1019"
+ },
+ {
+  "iso3": "MEX",
+  "name": "Mexico",
+  "wikidataId": "Q96"
+ },
+ {
+  "iso3": "MKD",
+  "name": "North Macedonia",
+  "wikidataId": "Q221"
+ },
+ {
+  "iso3": "MMR",
+  "name": "Myanmar",
+  "wikidataId": "Q836"
+ },
+ {
+  "iso3": "NGA",
+  "name": "Nigeria",
+  "wikidataId": "Q1033"
+ },
+ {
+  "iso3": "NLD",
+  "name": "Netherlands",
+  "wikidataId": "Q55"
+ },
+ {
+  "iso3": "NOR",
+  "name": "Norway",
+  "wikidataId": "Q20"
+ },
+ {
+  "iso3": "NZL",
+  "name": "New Zealand",
+  "wikidataId": "Q664"
+ },
+ {
+  "iso3": "PAK",
+  "name": "Pakistan",
+  "wikidataId": "Q843"
+ },
+ {
+  "iso3": "PER",
+  "name": "Peru",
+  "wikidataId": "Q419"
+ },
+ {
+  "iso3": "PHL",
+  "name": "Philippines",
+  "wikidataId": "Q928"
+ },
+ {
+  "iso3": "POL",
+  "name": "Poland",
+  "wikidataId": "Q36"
+ },
+ {
+  "iso3": "PRT",
+  "name": "Portugal",
+  "wikidataId": "Q45"
+ },
+ {
+  "iso3": "ROU",
+  "name": "Romania",
+  "wikidataId": "Q218"
+ },
+ {
+  "iso3": "RUS",
+  "name": "Russian Federation",
+  "wikidataId": "Q159"
+ },
+ {
+  "iso3": "SVK",
+  "name": "Slovak Republic",
+  "wikidataId": "Q214"
+ },
+ {
+  "iso3": "SVN",
+  "name": "Slovenia",
+  "wikidataId": "Q215"
+ },
+ {
+  "iso3": "SWE",
+  "name": "Sweden",
+  "wikidataId": "Q34"
+ },
+ {
+  "iso3": "TLS",
+  "name": "Timor-Leste",
+  "wikidataId": "Q574"
+ },
+ {
+  "iso3": "TTO",
+  "name": "Trinidad and Tobago",
+  "wikidataId": "Q754"
+ },
+ {
+  "iso3": "TUN",
+  "name": "Tunisia",
+  "wikidataId": "Q948"
+ },
+ {
+  "iso3": "TUR",
+  "name": "Turkiye",
+  "wikidataId": "Q43"
+ },
+ {
+  "iso3": "UKR",
+  "name": "Ukraine",
+  "wikidataId": "Q212"
+ },
+ {
+  "iso3": "USA",
+  "name": "United States",
+  "wikidataId": "Q30"
+ },
+ {
+  "iso3": "VEN",
+  "name": "Venezuela, RB",
+  "wikidataId": "Q717"
+ },
+ {
+  "iso3": "VNM",
+  "name": "Viet Nam",
+  "wikidataId": "Q881"
+ },
+ {
+  "iso3": "YEM",
+  "name": "Yemen, Rep.",
+  "wikidataId": "Q805"
+ },
+ {
+  "iso3": "ZAF",
+  "name": "South Africa",
+  "wikidataId": "Q258"
+ },
+ {
+  "iso3": "ZWE",
+  "name": "Zimbabwe",
+  "wikidataId": "Q954"
+ }
+]
