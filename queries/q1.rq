@@ -1,4 +1,10 @@
+# Q1 - Quels pays ont le plus de prix Nobel scientifiques (physique, chimie, médecine)
+#      par million d'habitants depuis 1960 ?
+# Nobel : lauréat -> pays de naissance, prix -> année + discipline
+# Banque mondiale : population du pays de naissance L'ANNÉE DU PRIX (SP.POP.TOTL)
 PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
 PREFIX schema: <https://schema.org/>
 PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
 PREFIX qb:     <http://purl.org/linked-data/cube#>
@@ -6,4 +12,28 @@ PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
 PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
 
 SELECT * WHERE {
+  {
+    SELECT ?pays (COUNT(?award) AS ?nbPrix) (SUM(?portion) AS ?nbPondere)
+           (ROUND(AVG(?pop)) AS ?popMoyenne)
+           (COUNT(?award) * 1000000 / AVG(?pop) AS ?prixParMillion)
+    WHERE {
+      ?laureate ex:birthCountry ?country ;
+                ex:received ?award .
+      ?award ex:year ?year ;
+             ex:category ?cat ;
+             ex:portion ?portion .
+      VALUES ?cat { cat:physics cat:chemistry cat:medicine }
+      FILTER (?year >= 1960)
+
+      ?obs sdmx-dimension:refArea ?country ;
+           ex:indicator ind:SP.POP.TOTL ;
+           sdmx-dimension:refPeriod ?year ;
+           sdmx-measure:obsValue ?pop .
+      ?country schema:name ?pays .
+    }
+    GROUP BY ?pays
+  }
+  FILTER (?nbPrix >= 3)   # au moins 3 prix : évite les micro-États à 1 prix
 }
+ORDER BY DESC(?prixParMillion)
+LIMIT 10

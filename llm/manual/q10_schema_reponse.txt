@@ -1,0 +1,41 @@
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+PREFIX qb:     <http://purl.org/linked-data/cube#>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?countryName ?laureateCount (AVG(?rdValue) AS ?averageRD)
+WHERE {
+  {
+    SELECT ?country (COUNT(DISTINCT ?laureate) AS ?laureateCount)
+    WHERE {
+      ?award a ex:NobelAward ;
+             ex:laureate ?laureate ;
+             schema:affiliation ?org .
+
+      ?laureate a schema:Person ;
+                ex:birthCountry ?birthCountry .
+
+      ?org schema:location ?country .
+
+      FILTER(?country != ?birthCountry)
+    }
+    GROUP BY ?country
+    ORDER BY DESC(?laureateCount)
+    LIMIT 10
+  }
+
+  ?country schema:name ?countryName .
+
+  ?obs a qb:Observation ;
+       sdmx-dimension:refArea ?country ;
+       ex:indicator ind:GB.XPD.RSDV.GD.ZS ;
+       sdmx-measure:obsValue ?rdValue .
+}
+GROUP BY ?country ?countryName ?laureateCount
+ORDER BY DESC(?laureateCount)

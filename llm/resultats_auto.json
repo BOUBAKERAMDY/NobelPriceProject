@@ -1,0 +1,134 @@
+[
+  {
+    "qid": "q1",
+    "config": "zero-shot",
+    "syntax_ok": false,
+    "attempts": 1,
+    "error": "Error: Error when executing SPARQL query : fr.inria.corese.core.sparql.triple.javacc1.JavaccParseException: Encountered \" \"order\" \"ORDER \"\" at line 36, column 1."
+  },
+  {
+    "qid": "q1",
+    "config": "schema",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 10,
+    "recall_keys": 0.2,
+    "values_ok": 0.0,
+    "identical": false,
+    "same_order": false
+  },
+  {
+    "qid": "q1",
+    "config": "schema+ex",
+    "syntax_ok": false,
+    "attempts": 1,
+    "error": "2026-12-01 16:59:38.754 [main] ERROR f.i.c.c.s.triple.parser.ASTQuery - Undefined prefix: qb:Observation"
+  },
+  {
+    "qid": "q1",
+    "config": "schema+ex+fix",
+    "syntax_ok": true,
+    "attempts": 2,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 10,
+    "recall_keys": 0.2,
+    "values_ok": 0.0,
+    "identical": false,
+    "same_order": false
+  },
+  {
+    "qid": "q10",
+    "config": "zero-shot",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 1,
+    "recall_keys": 0.0,
+    "values_ok": 0.0,
+    "identical": false,
+    "same_order": false
+  },
+  {
+    "qid": "q10",
+    "config": "schema",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 10,
+    "recall_keys": 1.0,
+    "values_ok": 1.0,
+    "identical": true,
+    "same_order": true
+  },
+  {
+    "qid": "q10",
+    "config": "schema+ex",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 10,
+    "recall_keys": 1.0,
+    "values_ok": 0.0,
+    "identical": false,
+    "same_order": false
+  },
+  {
+    "qid": "q10",
+    "config": "schema+ex+fix",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 10,
+    "rows_llm": 10,
+    "recall_keys": 1.0,
+    "values_ok": 0.0,
+    "identical": false,
+    "same_order": false
+  },
+  {
+    "qid": "q19",
+    "config": "zero-shot",
+    "syntax_ok": false,
+    "attempts": 1,
+    "error": "Error: Error when executing SPARQL query : fr.inria.corese.core.sparql.triple.javacc1.JavaccParseException: Encountered \" \"order\" \"ORDER \"\" at line 27, column 1."
+  },
+  {
+    "qid": "q19",
+    "config": "schema",
+    "syntax_ok": false,
+    "attempts": 1,
+    "error": "Error: Error when executing SPARQL query : fr.inria.corese.core.sparql.triple.javacc1.JavaccParseException: Encountered \" \"filter\" \"FILTER \"\" at line 30, column 5."
+  },
+  {
+    "qid": "q19",
+    "config": "schema+ex",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 24,
+    "rows_llm": 24,
+    "recall_keys": 1.0,
+    "values_ok": 1.0,
+    "identical": true,
+    "same_order": true
+  },
+  {
+    "qid": "q19",
+    "config": "schema+ex+fix",
+    "syntax_ok": true,
+    "attempts": 1,
+    "error": "",
+    "rows_ref": 24,
+    "rows_llm": 24,
+    "recall_keys": 1.0,
+    "values_ok": 1.0,
+    "identical": true,
+    "same_order": true
+  }
+]

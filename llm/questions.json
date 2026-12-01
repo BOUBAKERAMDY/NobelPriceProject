@@ -1,0 +1,17 @@
+[
+  {
+    "id": "q1",
+    "question": "Quels sont les 10 pays qui ont le plus de prix Nobel scientifiques (physique, chimie, médecine) depuis 1960 par million d'habitants ? On compte les prix selon le pays de naissance du lauréat, on divise par la population de ce pays l'année du prix, et on ne garde que les pays avec au moins 3 prix.",
+    "reference": "queries/q1.rq"
+  },
+  {
+    "id": "q10",
+    "question": "Quels sont les 10 pays qui attirent le plus de lauréats nés dans un autre pays (le pays de l'organisation d'affiliation au moment du prix est différent du pays de naissance), et quelle est leur dépense moyenne en R&D en % du PIB ?",
+    "reference": "queries/q10.rq"
+  },
+  {
+    "id": "q19",
+    "question": "Pour chaque pays de naissance comptant au moins 5 lauréats décédés, les lauréats vivent-ils plus longtemps que l'espérance de vie de leur pays ? Donne l'âge moyen au décès, l'espérance de vie du pays en 1960 et l'écart, trié par écart décroissant.",
+    "reference": "queries/q19.rq"
+  }
+]

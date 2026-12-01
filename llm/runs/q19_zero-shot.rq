@@ -1,0 +1,27 @@
+PREFIX nobel: <http://data.nobelprize.org/terms/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+PREFIX xsd:   <http://www.w3.org/2001/XMLSchema#>
+PREFIX wb:    <http://worldbank.org/indicator/>
+
+SELECT ?pays
+       (COUNT(DISTINCT ?laureat) AS ?nombreLaureats)
+       (AVG(?age) AS ?ageMoyenAuDeces)
+       (AVG(?esperanceVie) AS ?esperanceVie1960)
+       (AVG(?age) - AVG(?esperanceVie) AS ?ecart)
+WHERE {
+    ?laureat nobel:birthCountry ?pays ;
+             nobel:death ?dateDeces ;
+             nobel:birth ?dateNaissance .
+
+    BIND(YEAR(?dateDeces) - YEAR(?dateNaissance) AS ?age)
+
+    FILTER(?dateDeces != ?dateNaissance)
+
+    ?pays wb:lifeExpectancy ?esperanceVie .
+
+    FILTER(YEAR(?esperanceVie) = 1960)
+
+}
+GROUP BY ?pays
+HAVING (COUNT(DISTINCT ?laureat) >= 5)
+ORDER BY DESC(?ecart)

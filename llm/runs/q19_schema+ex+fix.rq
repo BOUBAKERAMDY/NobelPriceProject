@@ -1,0 +1,28 @@
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?pays ?nbLaureats ?ageMoyen ?esperanceVie ?ecart WHERE {
+  {
+    SELECT ?c ?pays (COUNT(DISTINCT ?l) AS ?nbLaureats)
+           (AVG(?age) AS ?ageMoyen)
+    WHERE {
+      ?l a schema:Person ;
+         ex:birthCountry ?c ;
+         ex:birthYear ?anneeNaissance ;
+         ex:deathYear ?anneeDeces .
+      ?c schema:name ?pays .
+      BIND (?anneeDeces - ?anneeNaissance AS ?age)
+    }
+    GROUP BY ?c ?pays
+    HAVING (COUNT(DISTINCT ?l) >= 5)
+  }
+  ?o sdmx-dimension:refArea ?c ;
+     ex:indicator ind:SP.DYN.LE00.IN ;
+     sdmx-dimension:refPeriod 1960 ;
+     sdmx-measure:obsValue ?esperanceVie .
+  BIND (?ageMoyen - ?esperanceVie AS ?ecart)
+}
+ORDER BY DESC(?ecart)

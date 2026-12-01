@@ -1,0 +1,45 @@
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?pays (SUM(?nbPrixParMillion) AS ?prixParMillion)
+WHERE {
+  {
+    SELECT ?pays ?annee ?c (COUNT(DISTINCT ?a) AS ?nbPrix)
+    WHERE {
+      ?a a ex:NobelAward ;
+         ex:year ?annee ;
+         ex:category ?categorie ;
+         ex:laureate ?l .
+      FILTER (?annee >= 1960)
+      FILTER (?categorie IN (cat:physics, cat:chemistry, cat:medicine))
+
+      ?l ex:birthCountry ?c .
+      ?c schema:name ?pays .
+
+      ?o a qb:Observation ;
+         sdmx-dimension:refArea ?c ;
+         ex:indicator ind:SP.POP.TOTL ;
+         sdmx-dimension:refPeriod ?annee ;
+         sdmx-measure:obsValue ?population .
+      FILTER (?population > 0)
+    }
+    GROUP BY ?pays ?annee ?c
+  }
+
+  FILTER (?nbPrix >= 1)
+
+  ?o sdmx-dimension:refArea ?c ;
+     ex:indicator ind:SP.POP.TOTL ;
+     sdmx-dimension:refPeriod ?annee ;
+     sdmx-measure:obsValue ?population .
+
+  BIND (?nbPrix * 1000000 / ?population AS ?nbPrixParMillion)
+}
+GROUP BY ?pays
+HAVING (SUM(?nbPrix) >= 3)
+ORDER BY DESC(?prixParMillion)
+LIMIT 10

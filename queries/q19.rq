@@ -1,4 +1,12 @@
+# Q19 - Les lauréats vivent-ils plus longtemps que l'espérance de vie
+#       de leur pays de naissance ?
+# Nobel : lauréat -> année de naissance, année de décès, pays de naissance
+# Banque mondiale : SP.DYN.LE00.IN du pays de naissance en 1960
+#   (1re année disponible ; presque tous les lauréats décédés sont nés avant 1960,
+#    donc on compare à une borne HAUTE de l'espérance de vie à leur naissance)
 PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
 PREFIX schema: <https://schema.org/>
 PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
 PREFIX qb:     <http://purl.org/linked-data/cube#>
@@ -6,4 +14,26 @@ PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
 PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
 
 SELECT * WHERE {
+  {
+    SELECT ?pays (COUNT(?laureate) AS ?nbDecedes)
+           (ROUND(AVG(?age) * 10) / 10 AS ?ageMoyenDeces)
+           (ROUND(SAMPLE(?ev) * 10) / 10 AS ?esperanceVie1960)
+           (ROUND((AVG(?age) - SAMPLE(?ev)) * 10) / 10 AS ?ecart)
+    WHERE {
+      ?laureate a schema:Person ;
+                ex:birthYear ?by ;
+                ex:deathYear ?dy ;
+                ex:birthCountry ?country .
+      BIND (?dy - ?by AS ?age)
+
+      ?obs sdmx-dimension:refArea ?country ;
+           ex:indicator ind:SP.DYN.LE00.IN ;
+           sdmx-dimension:refPeriod 1960 ;
+           sdmx-measure:obsValue ?ev .
+      ?country schema:name ?pays .
+    }
+    GROUP BY ?pays
+  }
+  FILTER (?nbDecedes >= 5)   # au moins 5 lauréats décédés pour une moyenne utile
 }
+ORDER BY DESC(?ecart)

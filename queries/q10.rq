@@ -1,9 +1,34 @@
+# Q10 - Quels pays « attirent » le plus de lauréats nés ailleurs,
+#       et quelle est leur dépense moyenne en R&D (% du PIB, 1996-2023) ?
+# Nobel : lauréat -> pays de naissance ; prix -> affiliation -> organisation -> pays
+# Banque mondiale : GB.XPD.RSDV.GD.ZS du pays d'accueil
 PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
 PREFIX schema: <https://schema.org/>
 PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
 PREFIX qb:     <http://purl.org/linked-data/cube#>
 PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
 PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
 
-SELECT * WHERE {
+SELECT ?paysAccueil (COUNT(DISTINCT ?laureate) AS ?laureatsVenusDAilleurs)
+       (SAMPLE(?rd) AS ?rdMoyenne)
+WHERE {
+  ?laureate ex:birthCountry ?birth ;
+            ex:received ?award .
+  ?award schema:affiliation ?org .
+  ?org schema:location ?host .
+  FILTER (?host != ?birth)
+  ?host schema:name ?paysAccueil .
+
+  OPTIONAL {
+    SELECT ?host (ROUND(AVG(?v) * 100) / 100 AS ?rd) WHERE {
+      ?o sdmx-dimension:refArea ?host ;
+         ex:indicator ind:GB.XPD.RSDV.GD.ZS ;
+         sdmx-measure:obsValue ?v .
+    } GROUP BY ?host
+  }
 }
+GROUP BY ?paysAccueil
+ORDER BY DESC(?laureatsVenusDAilleurs)
+LIMIT 10

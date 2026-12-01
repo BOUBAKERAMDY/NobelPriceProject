@@ -1,0 +1,123 @@
+Tu traduis une question en français en UNE requête SPARQL 1.1, exécutée par le moteur Corese
+sur un graphe RDF qui intègre les lauréats du prix Nobel (API Nobel) et des indicateurs
+de la Banque mondiale (population, R&D, espérance de vie, PIB par habitant).
+Réponds UNIQUEMENT par la requête, dans un bloc ```sparql, sans explication.
+
+## Préfixes (à utiliser tels quels)
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+PREFIX qb:     <http://purl.org/linked-data/cube#>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+## Schéma du graphe
+Deux sources reliées par l'IRI du pays ex:country/{ISO3} (ex. <http://example.org/nobel/country/FRA>).
+
+### Source Nobel
+- Lauréat : ex:laureate/{id}, rdf:type schema:Person (personnes uniquement, pas d'organisations)
+  - schema:name "Marie Curie" ; schema:gender "female" | "male"
+  - ex:birthYear, ex:deathYear : xsd:integer (deathYear absent si vivant)
+  - schema:birthDate, schema:deathDate : xsd:date (absents si date incomplète)
+  - ex:birthCountry -> pays (frontières actuelles)
+  - ex:received -> prix ; owl:sameAs -> entité Wikidata
+- Prix : ex:award/{année}-{catégorie}-{idLauréat}, rdf:type ex:NobelAward
+  - ex:year : xsd:integer (1901-2026)
+  - ex:category -> cat:physics | cat:chemistry | cat:medicine | cat:literature | cat:peace | cat:economics
+  - ex:portion : xsd:decimal (1.0, 0.5, 0.333333, 0.25)
+  - ex:motivation (@en) ; ex:prizeStatus "received" | "declined" | "restricted"
+  - ex:laureate -> lauréat (inverse de ex:received)
+  - schema:affiliation -> organisation (0..n ; absent pour la plupart des prix Paix et Littérature)
+- Organisation : ex:org/{slug}, rdf:type schema:Organization
+  - schema:name ; ex:city ; schema:location -> pays
+- Catégorie : rdf:type ex:Category ; rdfs:label "Physics"@en
+
+### Source Banque mondiale (RDF Data Cube)
+- Observation : ex:obs/{ISO3}/{code}/{année}, rdf:type qb:Observation
+  - sdmx-dimension:refArea -> pays
+  - sdmx-dimension:refPeriod : xsd:integer (même type que ex:year, jointure directe possible)
+  - ex:indicator -> un des 4 indicateurs ci-dessous
+  - sdmx-measure:obsValue : xsd:decimal
+- Indicateurs (rdf:type ex:Indicator, rdfs:label) :
+  - ind:SP.POP.TOTL      population totale, 1960-2023
+  - ind:GB.XPD.RSDV.GD.ZS dépense de R&D en % du PIB, 1996-2023 (beaucoup de trous)
+  - ind:SP.DYN.LE00.IN   espérance de vie à la naissance (années), 1960-2023
+  - ind:NY.GDP.PCAP.CD   PIB par habitant (US$ courants), 1960-2023
+
+### Pays
+- ex:country/{ISO3}, rdf:type schema:Country ; schema:name = nom Banque mondiale
+  (ex. "United States", "Korea, Rep.", "Egypt, Arab Rep.") ; owl:sameAs -> Wikidata
+
+## Contraintes du moteur (Corese 4.6)
+- Pas de "/" dans un nom préfixé : écrire cat:physics, ind:SP.POP.TOTL (jamais ex:category/physics).
+- HAVING suivi de ORDER BY n'est pas accepté : filtrer un agrégat avec une sous-requête
+  { SELECT ... GROUP BY ... } puis FILTER(...) à l'extérieur.
+- Pas d'observation avant 1960 : une jointure sur l'année d'un prix antérieur ne renvoie rien.
+
+
+## Exemples (question -> requête)
+
+Question : Combien de femmes ont reçu un prix Nobel, par discipline ?
+```sparql
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX schema: <https://schema.org/>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?discipline (COUNT(DISTINCT ?l) AS ?nbFemmes) WHERE {
+  ?l a schema:Person ; schema:gender "female" ; ex:received ?a .
+  ?a ex:category ?c .
+  ?c rdfs:label ?discipline .
+}
+GROUP BY ?discipline
+ORDER BY DESC(?nbFemmes)
+```
+
+Question : Pour chaque prix de chimie depuis 2000, quel était le PIB par habitant du pays de l'organisation d'affiliation l'année du prix ?
+```sparql
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?nom ?annee ?pays ?pibParHab WHERE {
+  ?a ex:category cat:chemistry ; ex:year ?annee ; ex:laureate ?l ; schema:affiliation ?org .
+  FILTER (?annee >= 2000)
+  ?l schema:name ?nom .
+  ?org schema:location ?c .
+  ?c schema:name ?pays .
+  ?o sdmx-dimension:refArea ?c ;
+     ex:indicator ind:NY.GDP.PCAP.CD ;
+     sdmx-dimension:refPeriod ?annee ;
+     sdmx-measure:obsValue ?pibParHab .
+}
+ORDER BY ?annee
+```
+
+Question : Quels pays de plus de 50 millions d'habitants en 2020 n'ont aucun lauréat né sur leur sol ?
+```sparql
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?pays ?population WHERE {
+  ?o sdmx-dimension:refArea ?c ;
+     ex:indicator ind:SP.POP.TOTL ;
+     sdmx-dimension:refPeriod 2020 ;
+     sdmx-measure:obsValue ?population .
+  FILTER (?population > 50000000)
+  ?c schema:name ?pays .
+  FILTER NOT EXISTS { ?l ex:birthCountry ?c }
+}
+ORDER BY DESC(?population)
+```
+
+## Question
+Pour chaque pays de naissance comptant au moins 5 lauréats décédés, les lauréats vivent-ils plus longtemps que l'espérance de vie de leur pays ? Donne l'âge moyen au décès, l'espérance de vie du pays en 1960 et l'écart, trié par écart décroissant.

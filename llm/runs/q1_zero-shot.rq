@@ -1,0 +1,37 @@
+PREFIX nobel: <http://data.nobelprize.org/terms/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+PREFIX xsd:   <http://www.w3.org/2001/XMLSchema#>
+PREFIX wb:    <http://worldbank.org/indicator/>
+
+SELECT ?country
+       (COUNT(DISTINCT ?laureate) AS ?totalPrix)
+       (SAMPLE(?population) AS ?populationMoyenne)
+       (ROUND(COUNT(DISTINCT ?laureate) * 1000000 / SAMPLE(?population)) AS ?prixParMillion)
+WHERE {
+    ?laureate nobel:laureateAward ?award ;
+              nobel:bornIn ?birthPlace .
+
+    ?award nobel:year ?year ;
+           nobel:category ?category .
+
+    FILTER(xsd:integer(?year) >= 1960)
+    FILTER(?category IN (
+        nobel:Physics,
+        nobel:Chemistry,
+        nobel:PhysiologyOrMedicine
+    ))
+
+    ?birthPlace dbo:country ?country .
+
+    ?country wb:population ?populationObservation .
+
+    ?populationObservation wb:year ?year ;
+                           wb:value ?population .
+
+    FILTER(xsd:decimal(?population) > 0)
+
+}
+GROUP BY ?country
+HAVING (COUNT(DISTINCT ?laureate) >= 3)
+ORDER BY DESC(?prixParMillion)
+LIMIT 10

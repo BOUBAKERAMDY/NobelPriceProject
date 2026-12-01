@@ -1,0 +1,27 @@
+PREFIX nobel: <http://example.org/nobel#>
+PREFIX wb: <http://example.org/worldbank#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?country ?foreignLaureates ?averageRD
+WHERE {
+    {
+        SELECT ?country (COUNT(DISTINCT ?laureate) AS ?foreignLaureates)
+        WHERE {
+            ?laureate nobel:bornCountry ?birthCountry ;
+                      nobel:affiliationCountry ?country .
+
+            FILTER(?birthCountry != ?country)
+        }
+        GROUP BY ?country
+        ORDER BY DESC(?foreignLaureates)
+        LIMIT 10
+    }
+
+    OPTIONAL {
+        ?country wb:researchAndDevelopment ?rd .
+    }
+
+    BIND(AVG(?rd) AS ?averageRD)
+}
+GROUP BY ?country ?foreignLaureates
+ORDER BY DESC(?foreignLaureates)

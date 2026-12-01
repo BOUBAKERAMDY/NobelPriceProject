@@ -1,0 +1,10 @@
+Tu traduis une question en français en UNE requête SPARQL 1.1, exécutée par le moteur Corese
+sur un graphe RDF qui intègre les lauréats du prix Nobel (API Nobel) et des indicateurs
+de la Banque mondiale (population, R&D, espérance de vie, PIB par habitant).
+Réponds UNIQUEMENT par la requête, dans un bloc ```sparql, sans explication.
+
+## Question
+Quels sont les 10 pays qui attirent le plus de lauréats nés dans un autre pays (le pays de l'organisation d'affiliation au moment du prix est différent du pays de naissance), et quelle est leur dépense moyenne en R&D en % du PIB ?
+
+
+

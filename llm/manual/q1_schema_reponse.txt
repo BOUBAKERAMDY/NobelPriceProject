@@ -1,0 +1,63 @@
+PREFIX ex:     <http://example.org/nobel/>
+PREFIX cat:    <http://example.org/nobel/category/>
+PREFIX ind:    <http://example.org/nobel/indicator/>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+PREFIX qb:     <http://purl.org/linked-data/cube#>
+PREFIX sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>
+PREFIX sdmx-measure:   <http://purl.org/linked-data/sdmx/2009/measure#>
+
+SELECT ?countryName ?totalAwards ?population
+       (?totalAwards * 1000000 / ?population AS ?awardsPerMillion)
+WHERE {
+  {
+    SELECT ?country ?countryName (COUNT(DISTINCT ?award) AS ?totalAwards)
+    WHERE {
+      ?laureate a schema:Person ;
+                ex:birthCountry ?country ;
+                ex:received ?award .
+
+      ?award a ex:NobelAward ;
+             ex:year ?year ;
+             ex:category ?category .
+
+      FILTER(?year >= 1960)
+      FILTER(?category IN (cat:physics, cat:chemistry, cat:medicine))
+
+      ?country schema:name ?countryName .
+    }
+    GROUP BY ?country ?countryName
+    HAVING (COUNT(DISTINCT ?award) >= 3)
+  }
+
+  ?observation a qb:Observation ;
+               sdmx-dimension:refArea ?country ;
+               sdmx-dimension:refPeriod ?year ;
+               ex:indicator ind:SP.POP.TOTL ;
+               sdmx-measure:obsValue ?population .
+
+  FILTER(?population > 0)
+
+  {
+    SELECT ?country (COUNT(DISTINCT ?award) AS ?totalAwards)
+    WHERE {
+      ?laureate a schema:Person ;
+                ex:birthCountry ?country ;
+                ex:received ?award .
+
+      ?award a ex:NobelAward ;
+             ex:year ?year ;
+             ex:category ?category .
+
+      FILTER(?year >= 1960)
+      FILTER(?category IN (cat:physics, cat:chemistry, cat:medicine))
+    }
+    GROUP BY ?country
+    HAVING (COUNT(DISTINCT ?award) >= 3)
+  }
+}
+GROUP BY ?countryName ?totalAwards ?population
+ORDER BY DESC(?awardsPerMillion)
+LIMIT 10
