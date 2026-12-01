@@ -213,7 +213,8 @@ Les trois questions croisent les deux sources et parcourent des parties différe
 | Q10 | personne → pays de naissance ; prix → affiliation → organisation → pays | R&D (moyenne 1996-2023) |
 | Q19 | personne (années de naissance et de décès) → pays de naissance | espérance de vie |
 
-Chaque requête a été vérifiée indépendamment, en Python directement sur les JSON nettoyés : Q1 donne
+Les captures viennent de Corese GUI 5.0.1 ; les mêmes requêtes donnent les mêmes résultats avec
+Corese-Command 4.6.2 (`run.ps1`). Chaque requête a été vérifiée indépendamment, en Python directement sur les JSON nettoyés : Q1 donne
 9 prix scientifiques pour la Suisse depuis 1960, Q10 donne 142 lauréats pour les États-Unis, comme
 dans Corese.
 
