@@ -1,5 +1,8 @@
 # Projet RML : Prix Nobel × Banque mondiale
 
+**Auteurs** : Imane Amraoui, Boubaker Amdyoun — Ingénierie des connaissances, Université Côte d'Azur,
+décembre 2026. Code : https://github.com/BOUBAKERAMDY/NobelPriceProject
+
 Intégration de l'API Nobel (JSON) et de l'API Indicateurs de la Banque mondiale (XML) en un graphe RDF
 avec RML (RMLMapper 8.1.0), interrogé en SPARQL dans Corese, puis prototype LLM question → SPARQL.
 
@@ -129,7 +132,8 @@ ex:obs/FRA/SP.POP.TOTL/1960 a qb:Observation ;
 (Les préfixes de cet extrait sont simplifiés pour la lecture : en Turtle et en SPARQL, un nom préfixé
 ne peut pas contenir `/`.) L'exemple cible écrit à la main avant les mappings est dans
 `rapport/exemple_cible.ttl` (Mandela + Curie + 2 observations, 76 triplets). Sur l'échantillon
-`data/sample/`, les mappings produisent ces 76 triplets et aucun en trop.
+`data/sample/` (3 lauréats, 10 observations), les mappings produisent les 76 triplets attendus, et aucun
+triplet en trop sur ces ressources.
 
 ## 5. Mappings RML
 
@@ -197,7 +201,7 @@ java -jar tools/rmlmapper.jar -m mappings/wb-mapping.ttl    -o rdf/wb.ttl    -s 
 |---|---|
 | `rdf/nobel.ttl` | 19 049 |
 | `rdf/wb.ttl` | 208 077 |
-| Union chargée dans Corese | 226 962 (les triplets `schema:Country` communs aux deux sources sont fusionnés) |
+| Union chargée dans Corese | 226 962 : 164 triplets sont produits par les deux mappings (le type `schema:Country` et le `schema:name` des 82 pays communs) et ne sont comptés qu'une fois |
 
 Instances (`queries/sanity.rq`) : 41 527 `qb:Observation`, 1 005 `ex:NobelAward`, 1 000 `schema:Person`,
 383 `schema:Organization`, 217 `schema:Country`, 6 `ex:Category`, 4 `ex:Indicator`. Contrôles : 0 IRI
@@ -325,7 +329,9 @@ LIMIT 10
 été récompensés dans un autre pays que leur pays natal ; 142 (57 %) l'ont été aux États-Unis. Les
 pays qui attirent sont tous des pays à forte R&D (≥ 1,8 % du PIB, sauf la Russie), mais le lien n'est
 pas monotone : Israël (4,26 %) et la Suède (3,38 %) dépensent plus que les États-Unis et en attirent
-très peu. Le nombre d'universités et la taille du pays comptent davantage que l'intensité de R&D.
+très peu. L'intensité de R&D (en % du PIB) ne suffit donc pas à expliquer le classement ; la dépense
+en valeur absolue, liée à la taille de l'économie, est une piste que nos indicateurs ne mesurent pas
+directement.
 **Choix** : moyenne 1996-2023 plutôt que l'année du prix, parce que la R&D n'existe qu'à partir de 1996
 et a beaucoup de trous (2 437 observations pour 156 pays). `OPTIONAL` garde un pays d'accueil sans
 donnée de R&D au lieu de l'éliminer silencieusement. `COUNT(DISTINCT ...)` évite de compter deux fois
@@ -379,9 +385,9 @@ ORDER BY DESC(?ecart)
 **Lecture** : dans les 24 pays, les lauréats décédés ont vécu plus longtemps que l'espérance de vie de
 1960 (de +5,4 ans en Suède à +55 ans en Chine).
 **Choix de l'année 1960** : c'est la première année disponible. Aucun des 697 lauréats décédés n'est né
-en 1960 ou après, donc une jointure sur l'année de naissance ne donnerait rien. L'espérance de vie de 1960
-est plus élevée que celle de leur année de naissance réelle (souvent 1900-1930) : la comparaison est
-plutôt favorable au pays.
+en 1960 ou après, donc une jointure sur l'année de naissance ne donnerait rien. La moitié d'entre eux
+sont nés entre 1881 et 1922 (médiane : 1905), quand l'espérance de vie était plus basse qu'en 1960 :
+comparer à 1960 est donc plutôt favorable au pays.
 **Limite importante (biais de survie)** : l'espérance de vie *à la naissance* inclut la mortalité
 infantile. Or un lauréat a, par définition, survécu jusqu'à l'âge adulte et jusqu'à son prix. L'écart
 est donc gonflé, surtout là où la mortalité infantile était forte (Chine, Inde). Il faudrait une
@@ -452,9 +458,9 @@ exemples, 1 question sur 3 est juste du premier coup. La seconde tentative ne s'
 |---|---|---|
 | Q1, Q10, Q19 zero-shot | Invente un vocabulaire : `nobel:bornIn`, `nobel:laureateAward`, `wb:population`, `dbo:country`… | Sans schéma, le LLM ne peut pas deviner nos IRI. Q10 s'exécute mais ne trouve aucun triplet et renvoie une ligne vide : **un vocabulaire inventé ne provoque pas d'erreur**, seulement un résultat vide |
 | Q1, Q19 zero-shot | `HAVING (...)` puis `ORDER BY` | Syntaxe SPARQL 1.1 correcte, refusée par Corese 4.6 : le LLM ne connaît pas cette contrainte |
-| Q1 schema | La population est jointe sur `?year`, une variable qui n'existe que dans la sous-requête | **Portée des variables** : à l'extérieur, `?year` est une nouvelle variable, donc chaque pays est joint avec toutes ses années de population (Israël apparaît 5 fois dans le top 10) |
-| Q1 schema+ex | Utilise `a qb:Observation` sans déclarer le préfixe `qb:` | Le LLM a recopié la liste de préfixes **des exemples**, qui n'utilisent pas `qb:`, au lieu de celle du schéma |
-| Q19 schema | `GROUP BY ?pays FILTER(COUNT(?laureate) >= 5)` | Le LLM a mal appliqué **notre propre consigne** (« filtrer un agrégat avec une sous-requête puis FILTER ») : `FILTER` à la place de `HAVING`, ce qui est invalide |
+| Q1 schema | La population est jointe sur `?year`, une variable qui n'existe que dans la sous-requête | **Portée des variables** : à l'extérieur, `?year` est une nouvelle variable, donc chaque pays est joint avec toutes ses années de population (Israël apparaît 6 fois dans le top 10, la Suisse 4 fois) |
+| Q1 schema+ex | Utilise `a qb:Observation` sans déclarer le préfixe `qb:` | Les préfixes déclarés sont exactement ceux du **2ᵉ exemple**, qui n'utilise pas `qb:`, et non la liste complète du schéma : le LLM a recopié l'exemple le plus proche |
+| Q19 schema | `GROUP BY ?pays FILTER(COUNT(?laureate) >= 5)` | Vraisemblablement **notre propre consigne** mal appliquée (« filtrer un agrégat avec une sous-requête puis FILTER ») : `FILTER` à la place de `HAVING`, ce qui est invalide. Sans cette consigne (zero-shot), le LLM avait écrit `HAVING` |
 | Q1 schema+ex+fix | Corrige le préfixe en n'utilisant plus `qb:`. Calcule Σ(prix de l'année ÷ population de l'année), une définition différente de la nôtre (prix ÷ population moyenne) mais défendable : 1,243 contre 1,226 pour la Suisse, même ordre. Une troisième sous-requête renvoie une ligne par (pays, année) et n'est jamais regroupée | Le message d'erreur suffit à corriger la **syntaxe**, mais le LLM réécrit toute la requête et introduit un nouveau problème de **regroupement** : la Suisse apparaît 8 fois dans le top 10 |
 | Q10 schema+ex | La sous-requête calcule le bon compte, mais la requête extérieure le recalcule avec `COUNT(DISTINCT ?l)`, où `?l` n'est plus visible | **Portée des variables** encore : les 10 bons pays et la bonne R&D, mais tous les comptes valent 0. **Erreur silencieuse** : la requête « a l'air juste » |
 
