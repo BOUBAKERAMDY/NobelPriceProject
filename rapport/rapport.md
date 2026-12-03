@@ -397,12 +397,11 @@ espérance de vie à 40 ou 60 ans, que l'API Indicateurs ne fournit pas.
 
 **Prototype** (`scripts/llm_sparql.py`) : le script construit le prompt, récupère la requête du LLM
 (bloc ```` ```sparql ````), l'exécute avec Corese-Command sur `rdf/nobel.ttl` + `rdf/wb.ttl`, puis
-compare le résultat à celui de notre requête de référence (`queries/qN.rq`). Deux modes :
-- **API** : appel direct à l'API Anthropic (`ANTHROPIC_API_KEY`), tout est automatique ;
-- **copier-coller** (`--prepare` / `--evaluate`) : le script écrit les prompts dans `llm/manual/`, on les
-  colle dans un chat, on recolle les réponses, et le script les exécute et les évalue.
+compare le résultat à celui de notre requête de référence (`queries/qN.rq`). Le LLM est utilisé par
+copier-coller, sans clé API : `--prepare` écrit les prompts dans `llm/manual/`, on les colle dans un chat
+et on recolle les réponses, puis `--evaluate` exécute et évalue les requêtes.
 
-Les résultats ci-dessous viennent du mode copier-coller avec **ChatGPT (GPT-4o)**, une **nouvelle
+Les résultats ci-dessous ont été obtenus avec **ChatGPT (GPT-4o)**, une **nouvelle
 conversation par essai** pour que le modèle ne voie pas ses essais précédents. Prompts, réponses brutes,
 requêtes générées et résultats sont conservés dans `llm/manual/` et `llm/runs/`.
 
@@ -494,7 +493,7 @@ exemples, 1 question sur 3 est juste du premier coup. La seconde tentative ne s'
   le graphe et que les comptes ne valent pas tous 0, puis renvoyer ces anomalies au LLM comme une erreur.
 - **Montrer quelques lignes du résultat au LLM** pour qu'il juge s'il est plausible.
 - **Répéter chaque essai** (3 à 5 fois) pour mesurer un taux de réussite plutôt qu'un seul résultat.
-- **Comparer plusieurs modèles**, par exemple avec le mode API.
+- **Comparer plusieurs modèles**, et automatiser les appels via une API pour pouvoir répéter les essais.
 
 ## 8. Discussion
 

@@ -15,16 +15,11 @@ powershell -ExecutionPolicy Bypass -File run.ps1 -SkipDownload   # Windows
 ```
 Sans l'option, les données sont retéléchargées depuis les API (les résultats peuvent alors changer).
 
-Prototype LLM (nécessite `ANTHROPIC_API_KEY`) :
-```bash
-python scripts/llm_sparql.py                    # 3 questions x 4 configurations -> llm/resultats_auto.md
-python scripts/llm_sparql.py --ask "Combien de lauréates en physique ?"
-```
-Sans clé API (copier-coller dans un chat) :
+Prototype LLM (copier-coller dans un chat, sans clé API) :
 ```bash
 python scripts/llm_sparql.py --prepare     # écrit llm/manual/*_prompt.txt
 # coller chaque prompt dans une nouvelle conversation, la réponse dans *_reponse.txt
-python scripts/llm_sparql.py --evaluate    # exécute dans Corese, compare aux références
+python scripts/llm_sparql.py --evaluate    # exécute dans Corese, compare aux références -> llm/resultats_auto.md
 ```
 
 ## Structure
