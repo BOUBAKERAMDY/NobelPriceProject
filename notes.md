@@ -111,7 +111,7 @@ source .venv/bin/activate
 | Fichier | Contenu |
 |---|---|
 | `country_iso3.csv` | 86 noms de pays Nobel → ISO3 (colonnes nobelName, iso3, wbName, method, wikidata) |
-| `countries.json` | 74 pays côté Nobel (iso3, nom WB, Q-id Wikidata) |
+| `countries.json` | 82 pays côté Nobel (iso3, nom WB, Q-id Wikidata) |
 | `laureates.json` | 1000 personnes |
 | `awards.json` | 1005 prix |
 | `affiliations.json` | 856 (prix × affiliation), 383 organisations distinctes |
@@ -138,7 +138,7 @@ source .venv/bin/activate
 | Namespace `wb:` | retiré ; structure `<data><obs>…</obs></data>` → itérateur `/data/obs` | — |
 | 4 fichiers indicateurs | fusionnés dans `wb_clean.xml` → un seul triples map | 13 858 + 2 437 + 13 854 + 11 378 = 41 527 |
 
-- Contrôle de jointure : **les 74 ISO3 côté Nobel ont tous des observations WB** (0 manquant).
+- Contrôle de jointure : **les 82 ISO3 côté Nobel ont tous des observations WB** (0 manquant).
 - `country_iso3.csv` : la colonne `wikidata` vient de `countryNow.sameAs` (pas besoin d'interroger Wikidata P298).
 
 ## Étape 4 — Modélisation
