@@ -1,7 +1,7 @@
 # Projet RML : Prix Nobel × Banque mondiale
 
 **Auteurs** : Imane Amraoui, Boubaker Amdyoun — Ingénierie des connaissances, Université Côte d'Azur,
-décembre 2026. Code : https://github.com/BOUBAKERAMDY/NobelPriceProject
+décembre 2026.
 
 Intégration de l'API Nobel (JSON) et de l'API Indicateurs de la Banque mondiale (XML) en un graphe RDF
 avec RML (RMLMapper 8.1.0), interrogé en SPARQL dans Corese, puis prototype LLM question → SPARQL.
